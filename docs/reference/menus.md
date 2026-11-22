@@ -655,6 +655,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
     - **Plank designs: *plank***: off draws a plain plank colour instead of the plank picture. Default: on.
     - **Close books in the background**: shows the shelf at once when you leave a book and finishes closing it later. Default: on.
     - **Use E-ink refresh rate for shelf pages**: shelf page turns flash clean as often as KOReader's own **Full refresh rate** (**Screen > E-ink settings**), to clear ghosting. A page that flashes skips its animation. E-ink only. Default: off.
+    - **Compiled code cache**: keeps a compiled copy of Bookshelf's code, so KOReader starts faster (about half a second on a Kindle Paperwhite). Turn it off if Bookshelf has trouble starting. Bookshelf turns it off by itself if it fails to start twice in a short time. Takes effect when KOReader restarts. Default: on.
     - **Pre-warm shelf cache**: gets each shelf ready in the background after launch. Default: on.
     - **"Latest" walk depth**: how many folders deep the Latest source looks, 1 to 99. Default: 3.
     - **Cover cache: *N* MB**: memory for scaled covers, 8 to 128 MB. Default: set from your device's memory.

@@ -143,6 +143,7 @@ To hide them all at once, turn off **Bookshelf > Settings > Modules > On the she
 | **Shelf size** | How many books are on this shelf, by status. | |
 | **Countdown** | Days until (or since) a date. Add several, each with its own label. | **Change date…**, **Change label…** |
 | **Action** | A button that runs a plugin or action. | **Change action…**, **Icon…**, **Label…** |
+| **Vocab Word** | A word from KOReader's Vocabulary builder, its definition from your dictionaries, and the sentence and book you looked it up in. Tap the word for KOReader's dictionary popup; **✓ I know it** drops it from the rotation. Needs the Vocabulary builder plugin; the card says what to turn on if it's off or empty. | **Senses shown** (1, 2, 3 or **All**), **Word type**, **Book context**, **Review-due words first**, **Dictionary**, and **Reset known words**. |
 | **Weather** | Today's weather, from Open-Meteo. | **City**, °C or °F. |
 | **On This Day**, **Trivia**, **Daily Fun** | History, quiz questions, jokes and facts. | Categories and difficulty, where they apply. |
 

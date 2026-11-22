@@ -17,7 +17,7 @@ An EPUB has no page count until something lays it out, so a book you've never op
 
     1. **Publisher page numbers (fast)**: the printed page numbers some books carry. Not used for a book where you've turned off KOReader's **Use stable page numbers**.
     2. **Hardcover editions (fast)**: for books linked to [Hardcover](hardcover.md).
-    3. **Your reading settings (slow)**: lays each book out in your own font and margins, so the count matches what you see.
+    3. **Your reading settings (slow)**: lays each book out in your own font and margins, so the count matches what you see. If you've set a **Characters per page** default for KOReader's stable page numbers, it counts at that instead, as KOReader will when you open the book.
     4. **Calibre page column (fast)**: a `#pages` column, as Calibre's Count Pages plugin fills in.
     5. **Page counts in file names (fastest)**: a `p(320)` style count in the file name.
 

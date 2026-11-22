@@ -27,7 +27,7 @@ Both live in the Theme menu: open KOReader's menu, then **Theme** on the Bookshe
 :   Show the picture as its negative on a dark shelf.
 
 **Color behind wallpaper**
-:   The page colour, with or without a picture.
+:   The page colour, with or without a picture. It also fills the see-through parts of a PNG wallpaper.
 
 **Panel colors and shading**
 :   How strongly the top panel and footer are shaded over the picture, so they stay readable: **Transparent**, **Low**, **Moderate**, **Heavy** or **Solid**. Below them, **Panel color** gives the panels a colour of their own in place of white or black, and **Panel text** the colour of what's on them. Leave **Panel text** alone and it turns black or white to suit the panel.

@@ -4,9 +4,26 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 6.5.3</span>
+<span class="tag">These pages describe Bookshelf 6.6.0</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 6.6.0
+
+**Vocab Word module**
+:   A word from KOReader's Vocabulary builder, with its definition from your dictionaries and the sentence you looked it up in. Tap the word for KOReader's dictionary popup, or **✓ I know it** to drop it. If Vocabulary builder is off or empty, the card says how to fill it. [More](../customise/micro-modules.md#the-modules)
+
+**Page counts that don't change when you open a book**
+:   With a **Characters per page** default for KOReader's stable page numbers, **Extract page counts** counts unopened books at that, the same count KOReader gives them when you open them. [More](../organise/page-counts.md#extract-page-counts)
+
+**See-through wallpapers**
+:   The see-through parts of a PNG wallpaper show **Color behind wallpaper** instead of black. [More](../customise/wallpaper-colours.md)
+
+**Faded books over a wallpaper**
+:   Faded books let less of the wallpaper through, and with **Blur wallpaper behind panels** on, what shows through is blurred, so the book stays easy to make out.
+
+**Compiled code cache**
+:   **Advanced > Performance tweaks > Compiled code cache** keeps a compiled copy of Bookshelf's code so KOReader starts faster. Bookshelf turns it off by itself if it fails to start twice in a short time. [More](menus.md#advanced)
 
 ## 6.5.1
 
