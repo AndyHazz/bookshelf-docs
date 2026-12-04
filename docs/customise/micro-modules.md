@@ -146,8 +146,13 @@ To hide them all at once, turn off **Bookshelf > Settings > Modules > On the she
 | **Vocab Word** | A word from KOReader's Vocabulary builder, its definition from your dictionaries, and the sentence and book you looked it up in. Tap the word for KOReader's dictionary popup; **✓ I know it** drops it from the rotation. Needs the Vocabulary builder plugin; the card says what to turn on if it's off or empty. | **Senses shown** (1, 2, 3 or **All**), **Word type**, **Book context**, **Review-due words first**, **Dictionary**, and **Reset known words**. |
 | **Weather** | Today's weather, from Open-Meteo. | **City**, °C or °F. |
 | **On This Day**, **Trivia**, **Daily Fun** | History, quiz questions, jokes and facts. | Categories and difficulty, where they apply. |
+| **Continue reading** (MangaDex) | The MangaDex volume or chapter you read last, how far in, and the next one a tap away. | |
+| **New chapters** (MangaDex) | Which titles you follow have chapters you haven't read, as of the last check. Tap to check again. | **Titles to show** |
+| **Downloads** (MangaDex) | What's downloaded from MangaDex, the space it takes, downloads still running, and reading updates waiting to go to MangaDex. | |
+| **Reading list** (MangaDex) | How many titles you have in each MangaDex reading status, each a tap from its shelf. | |
+| **Discover** (MangaDex) | A random title to try, from the most followed on MangaDex with chapters in your language. Tap to roll again. | |
 
-Weather, On This Day, Trivia and Daily Fun come from the internet. They fetch by themselves only when Wi-Fi is already on; otherwise they say **Tap to fetch**.
+Weather, On This Day, Trivia and Daily Fun come from the internet. They fetch by themselves only when Wi-Fi is already on; otherwise they say **Tap to fetch**. The MangaDex modules need [MangaDex shelves](../organise/mangadex.md) turned on, and only go online when you tap them.
 
 ### Quotes from files
 

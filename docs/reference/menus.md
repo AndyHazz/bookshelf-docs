@@ -17,7 +17,7 @@ Paths are written like **Bookshelf > Settings > Behavior**.
 | Open Bookshelf when KOReader starts | KOReader file browser menu, first (filing-cabinet) tab > **Start with** > **bookshelf** |
 | Change how many covers fit across and down | **Bookshelf > Adjust shelf/top panel size…**, or pinch and spread on the shelf |
 | Change the order of the shelf tabs | Long-press a tab, then **Shelf order…** |
-| Add or hide shelves | **Bookshelf > Edit shelves…** |
+| Add or hide shelves | **Bookshelf > Edit shelf menu…** |
 | Change a shelf's source, filters or sort | Long-press the shelf button to open the shelf editor |
 | Switch a shelf between Covers, List and Spines | Shelf editor > **View mode** > **Show as**, or long-press the page number in the footer |
 | Change the theme, wallpaper, plank or colours | **Bookshelf > Theme** |
@@ -63,8 +63,8 @@ The rows of KOReader's **Bookshelf** tab, top to bottom.
 
     The top panel takes whatever height is left. List and Spines shelves use the same space with their own row counts. This setting is shared by every shelf.
 
-**Edit shelves…**
-:   The list of your shelves. See [Edit shelves](#edit-shelves).
+**Edit shelf menu…**
+:   How the shelf menu looks, and the list of your shelves. See [Edit shelf menu](#edit-shelf-menu).
 
 **Theme (*name*)**
 :   Themes, wallpaper, plank, ornaments and colours. Named after the theme the shelf on screen wears. See [Theme](#theme).
@@ -87,17 +87,23 @@ The rows of KOReader's **Bookshelf** tab, top to bottom.
 
 This is KOReader's own setting, not a Bookshelf one. In KOReader's **file browser**, open the top menu, go to the first (filing-cabinet) tab, then the last row, **Start with**, and choose **bookshelf**. The row then reads **Start with: bookshelf** and the shelf opens at once. Choosing any other Start with option while the shelf is showing closes it. See also [Open on startup](../get-started/startup.md).
 
-## Edit shelves
+## Edit shelf menu
 
-**Bookshelf > Edit shelves…**
+**Bookshelf > Edit shelf menu…**
 
-!shot:side edit-shelves | Bookshelf > Edit shelves…
+!shot:side edit-shelves | Bookshelf > Edit shelf menu…
 
 **Flexible shelf widths**
 :   Sizes each shelf button to fit its label, so icon-only shelves stay narrow. Off gives every button the same width. Default: on (off if you upgraded from a version before this setting).
 
 **Uppercase labels**
 :   Shows shelf names and the breadcrumb in capitals. Off shows them exactly as typed. Default: on.
+
+**Rows: *N***
+:   How many rows the shelf menu has, 1 to 3. With one row the menu turns pages when your shelves don't fit; with two or three they spread over the rows, and it only pages if they still don't fit. Default: 1.
+
+**Rounded corners**
+:   Rounds the corners of the shelf menu. Drilled into a shelf, the left end of the breadcrumb is rounded. Default: off.
 
 One row per shelf
 :   Each of your top-level shelves, with a tick when it is shown. **Tap** a row to open that shelf's [shelf editor](#the-shelf-editor). **Long-press** it to show or hide the shelf. This is the only place to hide a shelf. Shelves inside a shelf of shelves are not listed. A grey line at the foot says the same: **Tap a shelf to edit it. Long-press to show or hide it.**
@@ -159,7 +165,7 @@ A fresh install starts with four shelves: **Home** (every book under your home f
 :   The colour that shows round the picture. Long-press to reset. Default: white.
 
 **Panel colors and shading: *level***
-:   How strongly the top panel and footer are shaded over the wallpaper: **Transparent**, **Low**, **Moderate**, **Heavy** or **Solid**. Below the levels, **Panel color** and **Panel text**, the same rows as in Colors. Default: Heavy.
+:   How strongly the top panel and footer are shaded over the wallpaper: **Transparent**, **Low**, **Moderate**, **Heavy** or **Solid**. Below the levels, **Panel colors**, the same row as in Colors. Default: Heavy.
 
 **Blur wallpaper behind panels**
 :   Blurs the picture behind the top panel and footer before shading it. Greyed out at Transparent and Solid. Default: off.
@@ -202,11 +208,11 @@ A fresh install starts with four shelves: **Home** (every book under your home f
     **Rating stars**
     :   The stars in the top panel's rating row and in list rows. Default: unset, following the text colour.
 
-    **Badge foreground** / **Badge background**
-    :   Text and fill of the series number and page badges. Defaults: 100% and 0%.
+    **Badge colors: *text* on *background***
+    :   Text and fill of the series number and page badges. Defaults: 100% on 0%.
 
-    **Panel color** / **Panel text**
-    :   The colour of the top panel and footer, blended over the wallpaper as strongly as the shading says, and the text and icons on them. Default: white by day, black on a dark shelf; with a panel colour set, **Panel text** is **Auto**, black or white, whichever reads on it.
+    **Panel colors: *text* on *background***
+    :   The colour of the top panel and footer, blended over the wallpaper as strongly as the shading says, and the text and icons on them. Default: white by day, black on a dark shelf; with a panel colour set, the text is **Auto**, black or white, whichever reads on it.
 
     **Module background** / **Module border**
     :   The card behind each module and the line round it. A module can have its own, from **Style** in the [layout editor](#layout-editor). Defaults: about 7% (a very light grey); the border follows the text colour.
@@ -220,19 +226,19 @@ A fresh install starts with four shelves: **Home** (every book under your home f
     **Cover shadow color**
     :   The drop shadow behind covers and folder cards. Default: mid grey, darker in night mode.
 
-    **Folder overlay background** / **Folder text color**
-    :   The card fill behind folder and stack tiles, and their label text. Defaults: 20% and 100%.
+    **Folder label colors: *text* on *background***
+    :   The card fill behind folder and stack tiles, and their label text. Defaults: 100% on 20%.
 
     **Shelf menu background**
     :   The bar behind the shelf buttons. Its picker has an extra **Transparent** choice. Default: white by day, black at night.
 
-    **Selected shelf background** / **Selected shelf text**
-    :   The selected shelf button. Defaults: inverted (100%) and paper white (0%).
+    **Selected shelf colors: *text* on *background***
+    :   The selected shelf button. Defaults: paper white (0%) on inverted (100%).
 
 !shot:side colour-picker | The colour picker on a colour screen
 
 The colour picker
-:   On a colour screen: 25 colour chips and a `#` field for a hex colour. On a greyscale screen: 15 greys from white to black, as they look on screen. Tap a chip to try it on the shelf behind. The footer has **Cancel** (puts the old colour back), **Default** and **Apply**.
+:   On a colour screen: 25 colour chips and a `#` field for a hex colour. On a greyscale screen: 15 greys from white to black, as they look on screen. Tap a chip to try it on the shelf behind. The footer has **Cancel** (puts the old colour back), **Default** and **Apply**. For the rows that pair a text with its background, the picker shows a preview of the two together, with **Text** and **Background** buttons to choose which one the chips change. **Default** and **Cancel** act on both.
 
 ### Theme library
 
@@ -654,7 +660,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
     - **Disable spine mode shadows**: flat spines with no shadows. Default: off.
     - **Plank designs: *plank***: off draws a plain plank colour instead of the plank picture. Default: on.
     - **Close books in the background**: shows the shelf at once when you leave a book and finishes closing it later. Default: on.
-    - **Use E-ink refresh rate for shelf pages**: shelf page turns flash clean as often as KOReader's own **Full refresh rate** (**Screen > E-ink settings**), to clear ghosting. A page that flashes skips its animation. E-ink only. Default: off.
+    - **Anti-ghosting: *mode***: how hard the shelf works against the faint ghosts e-ink leaves behind. **Off**: no flashes of its own. **Auto**: shelf page turns flash clean as often as KOReader's own **Full refresh rate** (**Screen > E-ink settings**). **Ghostbusters**: every change that can leave a ghost flashes clean, just the part of the screen that changed: page turns, switching shelves, opening and closing the shelf, closing a menu or popup over it, waking from the screensaver, and the whole screen when you change theme. A page that flashes skips its animation. E-ink only. Default: Off (Auto if you had **Use E-ink refresh rate for shelf pages** on).
     - **Compiled code cache**: keeps a compiled copy of Bookshelf's code, so KOReader starts faster (about half a second on a Kindle Paperwhite). Turn it off if Bookshelf has trouble starting. Bookshelf turns it off by itself if it fails to start twice in a short time. Takes effect when KOReader restarts. Default: on.
     - **Pre-warm shelf cache**: gets each shelf ready in the background after launch. Default: on.
     - **"Latest" walk depth**: how many folders deep the Latest source looks, 1 to 99. Default: 3.
@@ -684,16 +690,19 @@ The buttons that open the start menu while reading are under **Advanced > While 
 **Genres from calibre only**
 :   For a book in your Calibre library, only Calibre's tags are its genres, never the tags stored in the book file. Greyed out unless **Read calibre metadata.calibre** is on. Default: off.
 
+**Detect manga**
+:   Reads each comic's and EPUB's own details, in the background, for whether it reads right to left. Manga found this way are mirrored on the shelf: paperbacks with the spine on the right, facing out the other way and opening from the right. Off: the files aren't read for it and every book opens from the left. Default: on.
+
 ## The shelf editor
 
-**Tap the button of the shelf you're on**, **long-press any shelf button**, or tap a shelf in **Edit shelves…**. Titled **Editing shelf: *name***. Every change applies and saves straight away, with the shelf redrawing behind; there is no Save button. For a walkthrough, see [Shelves](../organise/shelves.md) and [Sources, filters and sorting](../organise/sources-filters.md).
+**Tap the button of the shelf you're on**, **long-press any shelf button**, or tap a shelf in **Edit shelf menu…**. Titled **Editing shelf: *name***. Every change applies and saves straight away, with the shelf redrawing behind; there is no Save button. For a walkthrough, see [Shelves](../organise/shelves.md) and [Sources, filters and sorting](../organise/sources-filters.md).
 
 The front page is a set of cards, each showing its current value, two to a row: **Source** and **View mode**, **Filters** and **Sort**, **Theme** and **Modules** (one to a row on a narrow screen). A card opens a page inside the editor: its title is a breadcrumb such as *Home › Filters › Genre*, **Back** at its left goes back a page (the chevron alone when the title leaves no room), and the X at its right closes the editor. On a device with keys, the arrow keys move a focus ring through the cards and buttons.
 
 !shot:side shelf-editor | The shelf editor
 
 The strip under the title
-:   **Edit shelf name** opens the **Shelf name** box with **Cancel**, **Insert icon…** (the way to give a shelf an icon) and **OK**. **Shelf order…** opens the [Shelf order](#shelf-order) page. At the right, **Copy** makes a copy right after this shelf, called "*name* (copy)", with the shelves inside it if it is a shelf of shelves, and opens its editor. **Move to…** opens a page with the **Shelf menu** and, under **Into a shelf of shelves**, each shelf of shelves this one can go into; where it is now is marked. With no shelf of shelves yet, it says how to make one.
+:   **Edit shelf name** opens the **Shelf name** box with **Cancel**, **Insert icon…** (the way to give a shelf an icon), **Default** (puts back the name the shelf would give itself) and **OK**. **Shelf order…** opens the [Shelf order](#shelf-order) page. At the right, **Copy** makes a copy right after this shelf, called "*name* (copy)", with the shelves inside it if it is a shelf of shelves, and opens its editor. **Move to…** opens a page with the **Shelf menu** and, under **Into a shelf of shelves**, each shelf of shelves this one can go into; where it is now is marked. With no shelf of shelves yet, it says how to make one.
 
 **Source / grouping: *source***
 :   Opens the [Source](#source) page. Changing the source resets the sort to that source's default. Giving a shelf of shelves another source deletes the shelves inside it, after asking.
@@ -833,7 +842,7 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 !shot:side shelf-style-spines | View mode: Spines
 
 **Face out: *summary*** (Spines)
-:   Opens the **Face out** page: which books stand face out. Tick any of **Unread**, **Reading**, **On hold**, **Finished** (under **Reading status**); **First in series**, **First unread in series**, **Unread standalone** (under **Series**); **Favorites**, **Recently added** (with **How many of the newest**: 1, 3, 5, 10 or 20; default 5) and **In a collection** (which asks for the collection) under **Other**. Under **Whole shelf**: **All books** or **None**. A shelf of one collection also offers **Choose for each book**: every book faces out until you turn it spine out with **Face out** in its [Arrange](../organise/collections.md#arrange-the-books) menu. A line at the top says what the page is for. Default: Favorites (Home ships with Favorites, Reading and the newest 5).
+:   Opens the **Face out** page: which books stand face out. Tick any of **Unread**, **Reading**, **On hold**, **Finished** (under **Reading status**); **First in series**, **First unread in series**, **Unread standalone** (under **Series**); **Favorites**, **Recently added** (with **How many of the newest**: 1, 3, 5, 10 or 20; default 5) and **In a collection** (which asks for the collection) under **Other**. Under **Whole shelf**: **All books** or **None**. **Random**, under **Other**, stands a random few face out: **How many at random** sets about how many (1 in 4, 8, 12 or 20; default 1 in 8), and **Pick other books** > **Shuffle** draws again. The same books stay face out from page to page, and after a restart, until you shuffle. A shelf of one collection also offers **Choose for each book**: every book faces out until you turn it spine out with **Face out** in its [Arrange](../organise/collections.md#arrange-the-books) menu. A line at the top says what the page is for. Default: Favorites (Home ships with Favorites, Reading and the newest 5).
 
     !shot face-out-dialog | Face out
 
@@ -1025,6 +1034,7 @@ The modules and their settings are listed on the [Modules](../customise/micro-mo
 - The strip: **This shelf uses the *name* collection.**, with **Edit shelf** (the shelf editor) and **Edit** (the book menu).
 - **Start**, **Page**, **Left**, **Right**, **Page**, **End**: the very start of the shelf, first on the page before, one place either way, first on the next page, the very end.
 - **Face out**, on a spines shelf whose Face out is **Choose for each book**. Lit while the book faces out.
+- **Lay flat**, on a spines shelf. Lit while the book lies flat; tap it again to stand the book back up. Books lying flat next to each other pile into one stack.
 - **Remove from collection**, at once.
 - **Add ornament…**, on a spines shelf with **Settings > Modules > On the shelf** on.
 - Gestures: swipe the book to move it a place; tap another book to pick it up instead; long-press another book or an ornament to swap places; swipe elsewhere on the shelf to turn the page; tap an ornament for its own Arrange menu. A tap anywhere else closes it.

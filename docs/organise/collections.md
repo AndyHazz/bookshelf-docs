@@ -56,6 +56,7 @@ A new shelf made from the Source page starts as Spines; one made from a book loo
 - **Long-press another book or ornament** to swap their places.
 - **Swipe the shelf** anywhere else to turn the page with the book still picked up, to take it further.
 - **Face out** (on a spines shelf set to **Choose for each book**) turns this book cover forward or spine out.
+- **Lay flat** (spines) lays this book on its side. Tap it again to stand it back up.
 - **Remove from collection** takes it off the shelf straight away, and says so.
 - **Add ornament…** (spines, with **Settings > Modules > On the shelf** on) picks an ornament from any pack and stands it next to the book. **Tap an ornament** to arrange it the same way; see [Pin one in place](../customise/ornaments.md#pin-one-in-place).
 
@@ -67,6 +68,10 @@ Filters don't stop you arranging a shelf. Two things do, and then a long-press o
 - **Series boxes** on: each series stands as one box, so its books can't be placed one by one. Turn them off in the shelf editor.
 
 **Favorites** can be arranged the same way: set a Favorites shelf's **Sort** to **Collection order**, then long-press a book on it.
+
+### Books lying flat
+
+On a spines shelf, books you lay flat next to each other pile into one stack, the way books end up on a real shelf. Each book in a stack still works like its spine: **tap** it to open it, **long-press** it to pick it up and move it, or to stand it back up with **Lay flat**. Move a flat book next to another stack and it joins that pile.
 
 A collection KOReader sorts itself (by title, say) isn't in an order of your own yet. Arrange opens and says so: **Place by hand** starts from the order on screen and turns KOReader's own sorting of that collection off.
 

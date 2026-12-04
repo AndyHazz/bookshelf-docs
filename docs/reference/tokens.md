@@ -184,7 +184,7 @@ In the top panel and status line, `[font=NAME]` sets the font for the whole sect
 | `%avg_page_time` | Average time per page for this book | *42s* |
 
 !!! tip
-    `%quote` picks a fresh highlight each time you select the book. Try it in the Description section in place of the blurb.
+    `%quote` picks a fresh highlight each time you select the book. Try it in the Description section in place of the blurb. When a highlight is too long to show whole, tap it to read all of it, with its chapter and page and a **View in book** button.
 
 ## Authors
 

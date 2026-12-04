@@ -30,7 +30,7 @@ Both live in the Theme menu: open KOReader's menu, then **Theme** on the Bookshe
 :   The page colour, with or without a picture. It also fills the see-through parts of a PNG wallpaper.
 
 **Panel colors and shading**
-:   How strongly the top panel and footer are shaded over the picture, so they stay readable: **Transparent**, **Low**, **Moderate**, **Heavy** or **Solid**. Below them, **Panel color** gives the panels a colour of their own in place of white or black, and **Panel text** the colour of what's on them. Leave **Panel text** alone and it turns black or white to suit the panel.
+:   How strongly the top panel and footer are shaded over the picture, so they stay readable: **Transparent**, **Low**, **Moderate**, **Heavy** or **Solid**. Below them, **Panel colors** gives the panels a colour of their own in place of white or black, and sets the colour of what's on them. Leave the text alone and it turns black or white to suit the panel.
 
 **Blur wallpaper behind panels**
 :   Frosted glass behind the panels.
@@ -93,7 +93,9 @@ Bookshelf keeps **separate colours for a light shelf and a dark shelf**. **Color
 
 **Rating stars** colours the stars in the top panel's rating row and in list rows. Left unset, they follow the text colour.
 
-**Panel color**, on the second page, gives the top panel and footer a colour of their own. Their text turns black or white to suit it, unless you pick **Panel text** too.
+**Panel colors**, on the second page, gives the top panel and footer a colour of their own. Their text turns black or white to suit it, unless you pick a text colour too.
+
+Colours that go together, a background and the text on it, share one row and one picker. The row reads like "**Badge colors: Black on White**", and the picker shows the two together, with **Text** and **Background** buttons to choose which one you're changing.
 
 !clip panel-colour | Theme > Colors > Panel color: a dark slate panel over the Leafy wallpaper.
 
@@ -104,13 +106,13 @@ Bookshelf keeps **separate colours for a light shelf and a dark shelf**. **Color
     | **Progress bar**, **Progress bar track** | the bar on covers you're reading |
     | **Bookmark color**, **Finished bookmark color** | the marks on books you're reading and have finished |
     | **Favorite heart color** (or star) | the favourite mark |
-    | **Badge foreground**, **Badge background** | the "#3" and "320 p" pills |
+    | **Badge colors** | the "#3" and "320 p" pills |
     | **Module background**, **Module border** | the cards behind [modules](micro-modules.md) |
     | **Border color** | cover frames, badge edges, folder card edges |
     | **Selection outline color** | the ring round the selected book |
     | **Cover shadow color** | the shadow behind covers |
-    | **Folder overlay background**, **Folder text color** | the cardboard on folder tiles, and its label |
+    | **Folder label colors** | the cardboard on folder tiles, and its label |
     | **Shelf menu background** | the bar behind the shelf tabs, or **Transparent** |
-    | **Selected shelf background**, **Selected shelf text** | the tab you're on |
+    | **Selected shelf colors** | the tab you're on |
 
 On colour e-ink, **Bookshelf > Settings > Advanced > Performance tweaks > Color panel dithering** keeps covers vivid when the shelf redraws. It's on by default.

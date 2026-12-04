@@ -20,7 +20,7 @@ A fresh install has four shelves: **Home** (every book, as spines, newest added 
 
 The new shelf sits just after the one you long-pressed.
 
-You can also add one from **Bookshelf > Edit shelves… > + Add new shelf**.
+You can also add one from **Bookshelf > Edit shelf menu… > + Add new shelf**.
 
 !!! tip "The quickest shelf of all"
     Long-press a series, author, genre or collection stack and choose **Pin to the shelf menu**. It becomes a shelf of its own.
@@ -71,7 +71,7 @@ At the bottom, **Delete** removes the shelf after asking, **New shelf** adds one
 
 <div class="walk flip" markdown>
 
-!clip manage-shelves | Edit shelves: hide one, move one.
+!clip manage-shelves | Edit shelf menu: hide one, move one.
 
 <div markdown>
 
@@ -87,15 +87,17 @@ Tap a shelf itself to open its editor instead.
 
 ### Hide, show and rename
 
-**Bookshelf > Edit shelves…** lists every shelf:
+**Bookshelf > Edit shelf menu…** lists every shelf:
 
 - **Tap** a shelf to open its editor, where **Edit shelf name** renames it.
 - **Long-press** a shelf to hide or show it. A hidden shelf keeps its settings.
 
-Two switches at the top change the whole shelf menu:
+Above the list, a few settings change the whole shelf menu:
 
 - **Flexible shelf widths**: each tab as wide as its name, so icon-only tabs stay narrow.
 - **Uppercase labels**: shelf names in capitals.
+- **Rows**: one, two or three rows of shelves. One row turns pages when your shelves don't fit; two or three put more of them in reach at once.
+- **Rounded corners**: a softer shelf menu.
 
 The size of the shelf menu's text is under **Bookshelf > Settings > Text size > Shelf menu**.
 
@@ -103,7 +105,7 @@ The size of the shelf menu's text is under **Bookshelf > Settings > Text size > 
 
 </div>
 
-!shot edit-shelves | Bookshelf > Edit shelves…
+!shot edit-shelves | Bookshelf > Edit shelf menu…
 
 ## Shelves inside shelves
 

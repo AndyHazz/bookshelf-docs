@@ -141,6 +141,7 @@ Like a bookshop dressing a shelf, some books can turn to show their cover. **Fac
 - **Reading status**: **Unread**, **Reading**, **On hold**, **Finished**
 - **Series**: **First in series**, **First unread in series**, or **Unread standalone** (unread books that aren't in a series)
 - **Other**: **Favorites**, **Recently added** with **How many of the newest** (1, 3, 5, 10 or 20), and **In a collection**, then choose which one: a To read pile, say
+- **Random**, also under Other: about 1 in 4, 8, 12 or 20 books, picked at random. They stay the same from page to page until you tap **Shuffle**
 - **Whole shelf**: **All books**, or **None**
 
 The line at the top says what's chosen. The Home shelf ships with Favorites, Reading and the five newest. A new shelf starts with Favorites.

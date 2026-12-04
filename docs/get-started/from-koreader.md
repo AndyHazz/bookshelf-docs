@@ -38,7 +38,7 @@ Everything is in the **Bookshelf** tab of KOReader's top menu, which only exists
 
 - **Open Bookshelf** / **Close Bookshelf**: in and out of the shelf.
 - **Adjust shelf/top panel size…**: columns and rows.
-- **Edit shelves…**: show, hide, reorder and add shelves.
+- **Edit shelf menu…**: show, hide, reorder and add shelves, and choose how the shelf menu looks.
 - **Theme**: wallpaper, plank, ornaments and colours.
 - **Settings**: everything else, from the top panel's content to gestures.
 - **Updates** and **About**.

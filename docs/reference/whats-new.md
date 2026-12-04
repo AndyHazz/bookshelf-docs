@@ -4,9 +4,44 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 6.6.1</span>
+<span class="tag">These pages describe Bookshelf 6.7.0</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 6.7.0
+
+**MangaDex shelves**
+:   Browse MangaDex from a shelf: popular, seasonal and top rated lists, tags, search, and your follows and reading lists once you sign in. Volumes or chapters download as you open them, and reading syncs back to your MangaDex account. Five start menu modules come with it. [More](../organise/mangadex.md)
+
+**Books that lie flat**
+:   On a shelf you arrange yourself, **Lay flat** in a book's Arrange menu lays it on its side, and neighbouring flat books pile into a stack. [More](../organise/collections.md#books-lying-flat)
+
+**Manga read right to left**
+:   Comics and EPUBs marked as reading right to left stand with the spine on the right, face out the other way and open from the right. **Advanced > Detect manga** turns it off. [More](menus.md#advanced)
+
+**ComicInfo.xml**
+:   Comics with a ComicInfo.xml show their own title, writers, series and number, summary and genres. [More](../organise/groups.md)
+
+**A series box's own look**
+:   Long-press a series box for **Box style** and **Box colors…**, kept on every shelf. [More](../organise/groups.md#series-boxes)
+
+**Paired colours**
+:   A background and the text on it share one row and one picker, with a preview of the two together. [More](../customise/wallpaper-colours.md)
+
+**Shelf menu on several rows**
+:   **Edit shelf menu… > Rows** spreads your shelves over two or three rows instead of turning pages, and **Rounded corners** softens the menu. **Edit shelves…** is now **Edit shelf menu…**. [More](../organise/shelves.md#hide-show-and-rename)
+
+**Anti-ghosting**
+:   **Advanced > Performance tweaks > Anti-ghosting**: **Off**, **Auto** (as **Use E-ink refresh rate for shelf pages** was) or **Ghostbusters**, which flashes away ghosting on page turns, shelf switches, closing menus and changing theme. [More](menus.md#advanced)
+
+**Random face out**
+:   **Face out > Random** stands about 1 in 4, 8, 12 or 20 books face out, the same ones until you tap **Shuffle**. [More](../use/shelf-styles.md#face-out)
+
+**Whole highlights from %quote**
+:   Tap a `%quote` too long to show whole for the full highlight, with **View in book**. [More](tokens.md)
+
+**New books from USB**
+:   Books copied over USB, from Calibre say, show up a few seconds after the shelf opens or you unplug, without a refresh.
 
 ## 6.6.0
 

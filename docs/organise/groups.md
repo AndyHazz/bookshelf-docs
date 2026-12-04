@@ -6,6 +6,8 @@ description: Series, author and genre shelves, series boxes, author name formatt
 
 Grouped shelves show one stack per series, author, genre, collection, format, rating, language or decade. Tap a stack to open it. These come from each book's own metadata, or from Calibre's if you use [Calibre metadata](other-libraries.md#calibre).
 
+Comics (CBZ, CBR and CB7) that carry a **ComicInfo.xml** use it: their own title, writers, series and issue or volume number, summary and genres, in place of the file name. Bookshelf reads them in the background, so a comic you've just added may show its file name for a moment.
+
 A book with several authors, genres or collections appears under each of them. To show it only once, turn on **Bookshelf > Settings > Library & search > Show each book in one group only**: it stays under its first author or genre, or the collection highest in KOReader's collection list. Search and filters still find it under all of them.
 
 <div class="walk" markdown>
@@ -25,6 +27,8 @@ On a spines shelf, set **View mode > Series boxes** and each series stands as an
 On a Covers or List shelf, **View mode > Series boxes** is **On** or **Off**: each series gets one tile, on a shelf of books and inside an author or other group.
 
 A series with only one book on the shelf stays an ordinary book.
+
+A series can keep its own look on every shelf: **long-press its box** and choose **Box style** (**Same as shelf**, **Cover**, **Plain** or **Spines**), or **Box colors…** for its own background and name colour.
 
 !shot series-boxes | Series boxes on a spines shelf, with read counts
 

@@ -58,6 +58,12 @@ description: Build shelves from anything - folders, series, authors, genres, col
 
     [:octicons-arrow-right-24: OPDS](opds.md)
 
+-   **MangaDex**
+
+    Manga from MangaDex as shelves, downloaded as you read.
+
+    [:octicons-arrow-right-24: MangaDex](mangadex.md)
+
 -   **Hardcover**
 
     Ratings, reviews, descriptions and covers from Hardcover.
