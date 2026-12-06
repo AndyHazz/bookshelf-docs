@@ -38,7 +38,8 @@ Paths are written like **Bookshelf > Settings > Behavior**.
 | Give a folder or series a picture | Long-press it > **Set folder image…** (or series, author…) |
 | Fill in page counts | **Bookshelf > Settings > Library & search > Extract page counts…** |
 | Make every book face out | Shelf editor > **View mode** > **Face out** > **All books** (Spines only) |
-| Arrange a shelf's books by hand | Source > **Your own collection**, then long-press a book on the shelf |
+| Face out or lay flat one book | Shelf editor > **View mode** > **Arrange books** (Spines only), then tap the book and **Face out** or **Lay flat** |
+| Put a shelf's books in your own order | Source > **Your own collection**, then long-press a book on the shelf |
 | Use Hardcover without a sync plugin | **Bookshelf > Hardcover enrichment > Hardcover API key** |
 | Back up or remove Bookshelf | See [Files, backup and removing](files.md) |
 | Start again with the default shelves | **Bookshelf > Settings > Advanced > Reset shelf menu to defaults** |
@@ -307,7 +308,7 @@ Ornament collection
 
 !shot:side settings-menu | Bookshelf > Settings
 
-**Bookshelf > Settings**. Rows that change the top panel are greyed out unless the shelf is on screen. In order: Status line, Edit top panel content, Cover display, List view, Text size, Bookshelf UI font, Image contrast, Modules, Start menu, Behavior, Library & search, Advanced.
+**Bookshelf > Settings**. Rows that change the top panel are greyed out unless the shelf is on screen. In order: Status line, Edit top panel content, Cover display, List view, Text size, Bookshelf UI font, Image contrast, Modules, Start menu, Behavior, Library & search, MangaDex, Advanced.
 
 ### Status line
 
@@ -459,7 +460,7 @@ Each cover mark (from Progress bars down to Favorite icon or star rating) opens 
 :   **None**, **Bookmark style** or **Small tick box**. Default: Bookmark style.
 
 **Fade finished books: *where***
-:   Draws finished books faded and see-through, covers and spines alike. Default: Off.
+:   Draws finished books faded and see-through, covers and spines alike. With **Show on spine shelves** on, a series box fades too once every book in it is finished. Default: Off.
 
 **On-hold display: *choice***
 :   **None**, **Pause badge**, **Faded cover** or **Both**. A faded book is see-through. Default: Both.
@@ -646,6 +647,55 @@ The buttons that open the start menu while reading are under **Advanced > While 
 **Sort Chinese text by pinyin**
 :   Default: off.
 
+### MangaDex
+
+**Bookshelf > Settings > MangaDex**. Every row but the first and the last is greyed out until MangaDex shelves are on. See [MangaDex](../organise/mangadex.md#settings).
+
+**MangaDex shelves**
+:   Turns MangaDex shelves on or off. The first time, a note says where the manga comes from, with **Turn on**, and then it offers a shelf of popular manga. Default: off.
+
+**Language: *language***
+:   The language of the chapters shown. Default: English.
+
+**Content: *level***
+:   **Safe only**, **Safe and suggestive**, **Up to erotica (18+)** or **Everything, including mature (18+)**. The two 18+ levels ask you to type 18+. Not shown while a content lock is set in `mangadex.txt` (see [For parents](../organise/mangadex.md#for-parents)). Default: Safe only.
+
+**Show long-strip (webtoon) titles**
+:   Long-strip titles are made for scrolling on a phone; on an e-reader their pages come out tall and narrow. Default: off.
+
+**Hide titles with nothing to read**
+:   Leaves off licensed titles whose chapters only link to the publisher's own site. Default: on.
+
+**Hide titles that start part-way**
+:   Leaves off titles whose early chapters were taken down, so what's left starts at chapter 74, say. Default: on.
+
+**Whole volumes as one book**
+:   A title's numbered volumes are books, each downloaded as one file with its chapters in the table of contents. Chapters not in a volume yet stay single chapters. Off: every chapter is its own book. Default: on.
+
+**Data saver (smaller pages)**
+:   MangaDex's more compressed pages, about half the size, with little difference on e-ink. Default: on.
+
+**Cover in the downloaded file**
+:   Puts the cover in each whole volume you download, as its first page, so the file keeps its cover in other apps and after **Reset book data…**. A volume that already starts with its cover may show it twice. New downloads only; single chapters are left as they are. Default: on.
+
+**Download ahead: *N***
+:   **Off**, 1, 2, 3 or 5. When you open a downloaded volume or chapter, the next ones download in the background, ready for when there's no Wi-Fi. Default: off.
+
+**Download folder: *folder***
+:   Where downloads go. Tap to choose another folder. Default: a **MangaDex** folder in your home folder.
+
+**Sign in…** / **Signed in as *name***
+:   The first time, explains how to make a personal API client on mangadex.org, then asks for its client id and secret, your username and your password. If MangaDex refuses the sign-in, it says why. Signed in, a tap signs you out, after asking.
+
+**Sync reading to MangaDex**
+:   Marks the chapters you finish as read on your MangaDex account, and adds a title you download (as Plan to read) or start reading (as Reading) to your library there, unless you gave it another status on MangaDex. Greyed out until you sign in. Default: on.
+
+**Clear MangaDex cache**
+:   Forgets the lists, titles and covers fetched from MangaDex. Downloads stay.
+
+**About MangaDex shelves**
+:   Where the manga comes from, and who translates it.
+
 ### Advanced
 
 **Bookshelf > Settings > Advanced**
@@ -665,7 +715,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
     - **Pre-warm shelf cache**: gets each shelf ready in the background after launch. Default: on.
     - **"Latest" walk depth**: how many folders deep the Latest source looks, 1 to 99. Default: 3.
     - **Cover cache: *N* MB**: memory for scaled covers, 8 to 128 MB. Default: set from your device's memory.
-    - **Clear cover cache**: empties the cover cache, and samples every spine's colour from its cover again.
+    - **Clear cover cache**: empties the cover cache, samples every spine's colour from its cover again, and downloads the covers on online catalogue shelves again.
     - **Color panel dithering**: colour e-ink only; keeps covers saturated. Default: on.
 
 **While reading**
@@ -758,7 +808,7 @@ The "Just one" pickers
 :   A page of the editor with a searchable grid of cards, titled **Choose *kind***. Where the choices have book counts, a switch beside the search box sorts them **A-Z** or **Most books** first; the order you pick is kept for the next picker. The back arrow goes back to the Source page. **Rating** offers one to five stars or **Unrated**.
 
 Collections list
-:   **Your own collection** opens your collections as a page of the editor, titled **Choose a collection**: tap one to use it, or **+ New collection** to make one. Long-press one to rename or delete it. A new shelf made this way starts as Spines, every book facing out until you turn it, with no ornaments dealt. See [Collections](../organise/collections.md#a-shelf-you-arrange-yourself).
+:   **Your own collection** opens your collections as a page of the editor, titled **Choose a collection**: tap one to use it, or **+ New collection** to make one. Long-press one to rename or delete it. A new shelf made this way starts as Spines, every book facing out (**All books**) until you turn it in [Arrange](#arrange), with **Ornaments** at **Pinned only**, so none are dealt. See [Collections](../organise/collections.md#a-shelf-you-arrange-yourself).
 
 Folder picker
 :   **Choose folder within home folder** lists every folder in your home folder that holds a book. **Browse device…** on the strip opens KOReader's own folder chooser so you can pick any folder.
@@ -842,9 +892,12 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 !shot:side shelf-style-spines | View mode: Spines
 
 **Face out: *summary*** (Spines)
-:   Opens the **Face out** page: which books stand face out. Tick any of **Unread**, **Reading**, **On hold**, **Finished** (under **Reading status**); **First in series**, **First unread in series**, **Unread standalone** (under **Series**); **Favorites**, **Recently added** (with **How many of the newest**: 1, 3, 5, 10 or 20; default 5) and **In a collection** (which asks for the collection) under **Other**. Under **Whole shelf**: **All books** or **None**. **Random**, under **Other**, stands a random few face out: **How many at random** sets about how many (1 in 4, 8, 12 or 20; default 1 in 8), and **Pick other books** > **Shuffle** draws again. The same books stay face out from page to page, and after a restart, until you shuffle. A shelf of one collection also offers **Choose for each book**: every book faces out until you turn it spine out with **Face out** in its [Arrange](../organise/collections.md#arrange-the-books) menu. A line at the top says what the page is for. Default: Favorites (Home ships with Favorites, Reading and the newest 5).
+:   Opens the **Face out** page: which books stand face out. Tick any of **Unread**, **Reading**, **On hold**, **Finished** (under **Reading status**); **First in series**, **First unread in series**, **Unread standalone** (under **Series**); **Favorites**, **Recently added** (with **How many of the newest**: 1, 3, 5, 10 or 20; default 5) and **In a collection** (which asks for the collection) under **Other**. Under **Whole shelf**: **All books** or **None**. **Random**, under **Other**, stands a random few face out: **How many at random** sets about how many (1 in 4, 8, 12 or 20; default 1 in 8), and **Pick other books** > **Shuffle** draws again, as does a gesture set to **Bookshelf: shuffle face-out books** (see [Gestures](gestures.md)). The same books stay face out from page to page, and after a restart, until you shuffle. A line at the top says what the page is for. Default: Favorites (Home ships with Favorites, Reading and the newest 5).
 
     !shot face-out-dialog | Face out
+
+**Arrange books** (Spines)
+:   Beside **Face out**, on the shelf on screen. Closes the editor and opens [Arrange](#arrange) on the first book on the page (tap another book on the shelf to pick it instead), to face out, turn spine out or lay flat one book at a time, whatever **Face out** says, or stand an ornament beside one. If nothing on the page can be arranged, it says so. Reads **Face out or lay flat**, or **Move, face out or lay flat** on a collection's shelf whose books can be moved. Once any book is set by hand it reads ***N* set by hand**, with a cross that puts them all back as the shelf's **Face out** has them, after asking. A shelf that isn't on screen shows the card only while it has books set by hand, to reset them. See [Arrange books](../use/shelf-styles.md#arrange-books).
 
 **Rows** (Spines)
 :   1 to 6, or Auto. Default: Auto.
@@ -865,7 +918,7 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 :   **On** or **Off**. Default: On.
 
 **Ornaments** (Spines)
-:   **None**, **Rarely**, **Often** or **Always**. Default: Often (Home ships with Always).
+:   **Pinned only**, **Rarely**, **Often** or **Always**: how many ornaments are dealt among the books. **Pinned only** deals none, but [pinned ornaments](../customise/ornaments.md#pin-one-in-place) still stand. Default: Often (Home ships with Always).
 
 !shot:side shelf-style-covers | View mode: Covers
 
@@ -1029,16 +1082,16 @@ The modules and their settings are listed on the [Modules](../customise/micro-mo
 
 ### Arrange
 
-**Long-press a book** on a shelf of one collection. Titled **Arrange: *title***; the book is lifted on the shelf and the menu stays open. See [Collections](../organise/collections.md#arrange-the-books).
+**Long-press a book** on a shelf of one collection, or, on any Spines shelf, tap **Arrange books** in the shelf editor's [View mode](#view-mode). Titled **Arrange: *title***; the book is lifted on the shelf and the menu stays open. See [Arrange books](../use/shelf-styles.md#arrange-books) and [Collections](../organise/collections.md#arrange-the-books).
 
-- The strip: **This shelf uses the *name* collection.**, with **Edit shelf** (the shelf editor) and **Edit** (the book menu).
-- **Start**, **Page**, **Left**, **Right**, **Page**, **End**: the very start of the shelf, first on the page before, one place either way, first on the next page, the very end.
-- **Face out**, on a spines shelf whose Face out is **Choose for each book**. Lit while the book faces out.
-- **Lay flat**, on a spines shelf. Lit while the book lies flat; tap it again to stand the book back up. Books lying flat next to each other pile into one stack.
-- **Remove from collection**, at once.
+- The strip: **This shelf uses the *name* collection.** on a collection's shelf; on any other, the sort that keeps its books in place, such as **Shelf sort: Title**. Then **Edit shelf** (the shelf editor) and **Edit** (the book menu).
+- **Start**, **Page**, **Left**, **Right**, **Page**, **End**, on a collection's shelf: the very start of the shelf, first on the page before, one place either way, first on the next page, the very end.
+- **Face out**, on a spines shelf. Lit while the book faces out. Tap it to turn the book cover forward, or spine out if it faces out already, whatever the shelf's **Face out** says.
+- **Lay flat**, on a spines shelf. Lit while the book lies flat; tap it again to stand the book back up as the shelf's **Face out** has it. Books lying flat next to each other pile into one stack.
+- **Remove from collection**, on a collection's shelf, at once.
 - **Add ornament…**, on a spines shelf with **Settings > Modules > On the shelf** on.
-- Gestures: swipe the book to move it a place; tap another book to pick it up instead; long-press another book or an ornament to swap places; swipe elsewhere on the shelf to turn the page; tap an ornament for its own Arrange menu. A tap anywhere else closes it.
-- When the shelf can't be arranged, it says why, with **Sort by collection order** (sorted another way) or **Place by hand** (a collection KOReader sorts itself), and **Remove from collection**.
+- Gestures: tap another book to pick it up instead; swipe elsewhere on the shelf to turn the page; tap an ornament for its own Arrange menu. On a collection's shelf, also swipe the book to move it a place, and long-press another book or an ornament to swap places. A tap anywhere else closes it.
+- When a collection's shelf can't be arranged, it says why, with **Sort by collection order** (sorted another way) or **Place by hand** (a collection KOReader sorts itself), and **Remove from collection**.
 
 ## Updates
 

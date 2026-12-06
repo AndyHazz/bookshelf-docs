@@ -44,34 +44,38 @@ From a book
 From the Source page
 :   In the shelf editor, tap **Source**, then **Your own collection**, under the Home cards. Tap a collection to use it, or **+ New collection** to make one.
 
-A new shelf made from the Source page starts as Spines; one made from a book looks like the shelf you made it from. On spines every book faces out until you turn it (**Face out: Choose for each book**), and no ornaments are dealt, so you can place your own. Change any of that in its **View mode**.
+A new shelf made from the Source page starts as Spines; one made from a book looks like the shelf you made it from. On spines every book faces out (**Face out: All books**) until you turn it with [Arrange](#arrange-the-books), and **Ornaments** is **Pinned only**, so none are dealt and you can place your own. Change any of that in its **View mode**.
 
 ### Arrange the books
 
-**Long-press a book** on the shelf. Instead of the book menu, **Arrange: *title*** opens and the book is lifted. The menu stays open while you work:
+**Long-press a book** on the shelf. Instead of the book menu, **Arrange: *title*** opens and the book is lifted. On spines, **View mode > Arrange books** in the shelf editor opens it too, on the first book on the page. The menu stays open while you work:
 
 - **Start**, **Page**, **Left**, **Right**, **Page** and **End** move it to the very start of the shelf, first on the page before, one place left or right, first on the next page, or the very end.
 - **Swipe the book** left or right to move it one place.
 - **Tap another book** to pick that one up instead.
 - **Long-press another book or ornament** to swap their places.
 - **Swipe the shelf** anywhere else to turn the page with the book still picked up, to take it further.
-- **Face out** (on a spines shelf set to **Choose for each book**) turns this book cover forward or spine out.
+- **Face out** (spines) turns this book cover forward, or spine out if it faces out already, whatever the shelf's own **Face out** says.
 - **Lay flat** (spines) lays this book on its side. Tap it again to stand it back up.
 - **Remove from collection** takes it off the shelf straight away, and says so.
 - **Add ornament…** (spines, with **Settings > Modules > On the shelf** on) picks an ornament from any pack and stands it next to the book. **Tap an ornament** to arrange it the same way; see [Pin one in place](../customise/ornaments.md#pin-one-in-place).
 
 The strip at the top names the collection, with **Edit shelf** for the shelf editor and **Edit** for the book's own menu. A tap anywhere else closes it.
 
-Filters don't stop you arranging a shelf. Two things do, and then a long-press opens the book menu as usual:
+**Face out**, **Lay flat** and **Add ornament…** work on any Spines shelf, not just a collection's. [Arrange books](../use/shelf-styles.md#arrange-books) has more, including how to reset every book you've set by hand.
+
+Filters don't stop you arranging a shelf. Two things stop the books moving, and then a long-press opens the book menu as usual:
 
 - **Sorted another way**: the shelf's first sort isn't **Collection order**. Set **Sort** to **Collection order** in the shelf editor.
 - **Series boxes** on: each series stands as one box, so its books can't be placed one by one. Turn them off in the shelf editor.
+
+On spines, **View mode > Arrange books** still opens Arrange there, for **Face out**, **Lay flat**, **Remove from collection** and ornaments. It says why the books can't move, with **Sort by collection order** when the sort is the reason.
 
 **Favorites** can be arranged the same way: set a Favorites shelf's **Sort** to **Collection order**, then long-press a book on it.
 
 ### Books lying flat
 
-On a spines shelf, books you lay flat next to each other pile into one stack, the way books end up on a real shelf. Each book in a stack still works like its spine: **tap** it to open it, **long-press** it to pick it up and move it, or to stand it back up with **Lay flat**. Move a flat book next to another stack and it joins that pile.
+On a spines shelf, books you lay flat next to each other pile into one stack, the way books end up on a real shelf. Each book in a stack still works like its spine: **tap** it to open it, and on a collection's shelf **long-press** it to pick it up and move it, or to stand it back up with **Lay flat**. On any other Spines shelf, stand it back up from [Arrange books](../use/shelf-styles.md#arrange-books). Move a flat book next to another stack and it joins that pile.
 
 A collection KOReader sorts itself (by title, say) isn't in an order of your own yet. Arrange opens and says so: **Place by hand** starts from the order on screen and turns KOReader's own sorting of that collection off.
 

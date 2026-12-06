@@ -119,14 +119,15 @@ Tap a spine and the book lifts off the shelf into the top panel. Tap it again to
 
 | Setting | What it does |
 |---------|--------------|
-| **Face out** | Which books turn to show their cover. See below. |
+| **Face out** | Which books turn to show their cover, by rule. See [below](#face-out). |
+| **Arrange books** | Beside **Face out**: set books one at a time on the shelf you're on. See [below](#arrange-books). |
 | **Rows** | How many shelves fit on the screen. **Auto** fits the space. |
 | **Thickness** | Fatter or thinner spines across the board, 60% to 200% (100% to begin with). |
 | **Book sizes** | **Varied** takes each book's height from its cover and thickness from its page count. **Equal height** stands every book at one height, keeping its own width and thickness, so a landscape book facing out shows its whole cover. **Same** stands every book at one size. |
 | **Book binding** | **Hardback** or **Paperback**: thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. |
 | **Series boxes** | Stands each series as an open slipcase holding its books, with a read count: **Cover** puts the first cover on the front, **Plain** just the series name, **Spines** the books spine-out with the first cover across them. Tap one to open the series. |
 | **Author on spine** | **On** prints the author under the title. |
-| **Ornaments** | How often [ornaments](../customise/ornaments.md) stand in the gaps: **None**, **Rarely**, **Often** or **Always**. |
+| **Ornaments** | How often [ornaments](../customise/ornaments.md) stand in the gaps: **Pinned only** (just the ones [pinned to the shelf](../customise/ornaments.md#pin-one-in-place)), **Rarely**, **Often** or **Always**. |
 
 The plank and ornaments come from the shelf's [theme](../customise/themes.md), and [theme packs](../customise/packs.md) bring more.
 
@@ -141,16 +142,40 @@ Like a bookshop dressing a shelf, some books can turn to show their cover. **Fac
 - **Reading status**: **Unread**, **Reading**, **On hold**, **Finished**
 - **Series**: **First in series**, **First unread in series**, or **Unread standalone** (unread books that aren't in a series)
 - **Other**: **Favorites**, **Recently added** with **How many of the newest** (1, 3, 5, 10 or 20), and **In a collection**, then choose which one: a To read pile, say
-- **Random**, also under Other: about 1 in 4, 8, 12 or 20 books, picked at random. They stay the same from page to page until you tap **Shuffle**
+- **Random**, also under Other: about 1 in 4, 8, 12 or 20 books, picked at random. They stay the same from page to page until you tap **Shuffle**, or use a gesture set to [**Bookshelf: shuffle face-out books**](../reference/gestures.md#gesture-manager-actions)
 - **Whole shelf**: **All books**, or **None**
 
-The line at the top says what's chosen. The Home shelf ships with Favorites, Reading and the five newest. A new shelf starts with Favorites.
+The **Face out** card on View mode says what's chosen: **Favorites + 2 more**, say. The Home shelf ships with Favorites, Reading and the five newest. A new shelf starts with Favorites, and one made from a collection or MangaDex with **All books**. To turn single books, whatever is checked here, use [Arrange books](#arrange-books).
 
 !shot face-out-dialog | View mode > Face out
 
 </div>
 
 !clip face-out | View mode > Face out > All books.
+
+</div>
+
+### Arrange books
+
+<div class="walk flip" markdown>
+
+!clip arrange-books | Arrange books: face out or lay flat one book at a time
+
+<div markdown>
+
+**Arrange books** sets the look of one book at a time, on the shelf you're on. Tap the shelf's tab to open its editor, then **View mode > Arrange books**. The editor closes and **Arrange: *title*** opens on the shelf, on the first book on the page. Tap any book on the shelf to pick it instead.
+
+- **Face out** turns the book cover forward, or spine out if it already faces out, whatever the shelf's **Face out** says: even a favourite can stand spine out.
+- **Lay flat** lays it on its side. Lay its neighbours flat too and they [pile into a stack](../organise/collections.md#books-lying-flat). Tap **Lay flat** again to stand it back up.
+- **Add ornament…** stands an ornament beside the book, pinned there. Tap the ornament to move it; see [Pin one in place](../customise/ornaments.md#pin-one-in-place).
+
+The strip at the top names the shelf's sort (**Shelf sort: Title**, say): the books keep that order, so Arrange doesn't move them. On a collection's shelf it names the collection instead, and in the collection's own order Arrange moves books as well: see [Arrange the books](../organise/collections.md#arrange-the-books).
+
+The **Arrange books** card reads **Face out or lay flat** (**Move, face out or lay flat** on a collection's shelf) until you set a book, then counts them: **3 set by hand**, say. Its cross puts every one back to the shelf's **Face out**, after asking.
+
+Show the shelf as **Covers** and it keeps the same order. The looks you set show only on Spines, and they're still there when you switch back.
+
+</div>
 
 </div>
 

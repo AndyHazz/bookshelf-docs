@@ -47,7 +47,7 @@ List and spine shelves have their own row counts, in each shelf's **View mode**.
 | **Reading bookmarks** | A bookmark on books you're reading. |
 | **Page badge** | **Pages**, **Percent read**, both, or **Off**. |
 | **Completed book badge** | **Bookmark style**, **Small tick box** or **None** on finished books. |
-| **Fade finished books** | Finished books drawn faded and see-through, so the wallpaper shows a little. |
+| **Fade finished books** | Finished books drawn faded and see-through, so the wallpaper shows a little. On spine shelves a series box fades too, once every book in it is finished. |
 | **On-hold display** | A pause badge, a faded cover, both or neither. |
 | **Show series #** | The **#3** badge: **Always**, **Within series folder** or **Never**. |
 | **Favorite icon or star rating** | A **Heart** or **Star** on favourites, or **Stars (rating)**: your star rating on every rated book. |

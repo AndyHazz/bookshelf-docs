@@ -30,7 +30,7 @@ A catalogue looks like any other shelf. Categories are tiles: tap to go in, swip
 
 The page counter reads "page 3 of 12+" while the catalogue is still loading more. Tap the **last page** arrow to walk to the real end: it counts as it goes, and a tap stops it.
 
-Everything you've seen is kept on the device, so a catalogue you've browsed opens instantly and works offline. Swipe down to fetch it fresh.
+Everything you've seen is kept on the device, so a catalogue you've browsed opens instantly and works offline. Swipe down to fetch it fresh, covers included, so a cover changed on the server shows.
 
 ## Downloading
 

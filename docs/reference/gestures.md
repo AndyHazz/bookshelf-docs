@@ -126,6 +126,7 @@ You can set any of KOReader's own gestures (a corner tap, a two-finger swipe and
 | **Bookshelf: open start menu** | Opens the start menu, even with its button turned off |
 | **Bookshelf: open modules** | Opens your modules full screen, even with the button turned off |
 | **Bookshelf: shuffle ornaments** | Deals the ornaments on the shelf on screen in a new order |
+| **Bookshelf: shuffle face-out books** | Picks other books to face out on the shelf on screen, like **Shuffle** on its **Face out** page. It works on a Spines shelf with **Random** face out; on any other shelf it says "This shelf doesn't face books out at random." |
 | **Bookshelf: toggle bulk selection mode** | Starts or stops bulk selection |
 | **Bookshelf: toggle selection on focused book** | Selects or deselects the focused book |
 | **Bookshelf: select all books in this shelf** | Selects every book on the shelf |

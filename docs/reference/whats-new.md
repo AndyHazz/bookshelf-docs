@@ -4,9 +4,23 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 6.7.0</span>
+<span class="tag">These pages describe Bookshelf 6.8.0</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 6.8.0
+
+**Arrange books on any Spines shelf**
+:   **View mode > Arrange books**, beside **Face out**, opens Arrange on the shelf on screen. Tap a book, then **Face out** or **Lay flat** to set its look by hand whatever the shelf's Face out says, or **Add ornament…** to stand one beside it. On a collection's shelf it moves books too. It takes over from **Face out > Choose for each book**. [More](../use/shelf-styles.md#arrange-books)
+
+**Shuffle face-out books from a gesture**
+:   **Bookshelf: shuffle face-out books** picks a new random set on a Spines shelf with **Random** face out. [More](gestures.md)
+
+**Faded series boxes**
+:   A series box on a Spines shelf fades once every book in it is read, with **Fade finished books > Show on spine shelves**. [More](../organise/groups.md#series-boxes)
+
+**MangaDex volumes keep their cover**
+:   **Settings > MangaDex > Cover in the downloaded file** puts a downloaded volume's cover in the file as its first page, so it stays after Reset book data and shows in other apps. [More](../organise/mangadex.md)
 
 ## 6.7.0
 

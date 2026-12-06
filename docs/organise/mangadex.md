@@ -80,7 +80,7 @@ Signing in adds shelves of the titles you follow and your reading lists, and mar
 2. Create a personal client (any name).
 3. Copy its client id, and its secret (**Get Secret**).
 
-Then **Bookshelf > Settings > MangaDex > Sign in…** asks for the client id, the secret, your username and your password.
+Then **Bookshelf > Settings > MangaDex > Sign in…** asks for the client id, the secret, your username and your password. If MangaDex refuses the sign-in, Bookshelf says why: MangaDex didn't accept your details, or the reason MangaDex gave.
 
 !!! tip "Typing all that on an e-reader is slow"
     From a computer, put it in a text file called `mangadex.txt` in Bookshelf's settings folder (`koreader/settings/bookshelf/`), one per line:
@@ -127,6 +127,9 @@ With **Sync reading to MangaDex** on (the default), a title you download is adde
 
 **Data saver (smaller pages)**
 :   MangaDex's more compressed pages, about half the size, with little difference on e-ink. Default: on.
+
+**Cover in the downloaded file**
+:   Each whole volume you download gets its cover as its first page, so the file keeps its cover in other apps and after **Reset book data…**. A volume that already opens on its cover may show it twice. Applies to new downloads; single chapters are left as they are. Default: on.
 
 **Download ahead: *N***
 :   When you open a downloaded volume or chapter, also download the next ones in the background, so they're ready without Wi-Fi. Default: off.

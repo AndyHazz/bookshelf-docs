@@ -23,12 +23,12 @@ Each shelf sets its own: long-press its tab, then **View mode** > **Ornaments**,
 
 | Level | Shelf ends | Gaps between groups |
 |-------|------------|---------------------|
-| **None** | none | none |
+| **Pinned only** | none | none |
 | **Rarely** | one shelf in four | none |
 | **Often** | every other shelf | one in four |
 | **Always** | every shelf | every other one |
 
-A shelf you haven't changed uses **Often**. Home ships with **Always**.
+**Pinned only** deals none, but pieces you've [pinned](#pin-one-in-place) to the shelf still stand. A shelf you haven't changed uses **Often**. Home ships with **Always**, and a new shelf for one of your collections starts on **Pinned only**.
 
 The count runs on through the whole shelf, page after page, rather than starting again on each page. Which shelf in each run gets the piece, and which end it stands at, is mixed up so the pages don't all look alike (it never picks the same end three times running). The mix belongs to the shelf, so a page looks the same every time you come back to it. A series, author or folder you open from the shelf gets a mix of its own.
 
@@ -108,16 +108,18 @@ Under them, the controls. The shelf redraws behind the menu as you go:
 
 Ornaments are dealt afresh as you page through a shelf. To keep one exactly where it stands, long-press it and tap **Pin to a spot**. It stays at that spot among the books, page after page, while the other ornaments carry on being dealt around it.
 
+To put one beside a particular book instead, use [Arrange](../use/shelf-styles.md#arrange-books), from the shelf's **View mode** > **Arrange books**. It lifts a book on the page (tap another to lift that one), and **Add ornament…** pins a piece of your choice just after it, or after the whole pile if the book is laid flat in a stack. This works on any Spines shelf, including one set to **Pinned only**, though not inside a series or folder you've opened from it.
+
 Long-press a pinned ornament for a smaller menu, **Arrange: *name***:
 
-- **Start**, **Page**, **Left**, **Right**, **Page** and **End** move it to the very start of the shelf, a page back, one place either way, a page on, or the very end. You can also swipe it along the shelf.
-- **Long-press another ornament** to swap their places (or a book, on a [shelf you arrange yourself](../organise/collections.md#arrange-the-books)). Tap another one to arrange that one instead.
+- **Start**, **Page**, **Left**, **Right**, **Page** and **End** move it to the very start of the shelf, a page back, one place either way, a page on, or the very end. You can also swipe it along the shelf. **Left**, **Right** and a swipe pass a stack of flat books in one step, rather than splitting it.
+- **Long-press another ornament** to swap their places (or a book, on a [shelf you arrange yourself](../organise/collections.md#arrange-the-books)). Tap another pinned ornament, or a book, to arrange that one instead.
 - **Swap ornament…** puts a different piece, from any pack, in this spot.
 - **Remove ornament** takes it off the shelf.
 - **Add ornament…** pins another piece right next to it.
 - The strip at the top has **Edit shelf**, for the shelf editor, and **Edit**, which opens the controls above (its size, height, tap action and so on).
 
-**Pin to a spot** needs **Settings > Modules > On the shelf** switched on. On a shelf of groups, such as series, it is only offered where the ornament stands between two groups.
+**Pin to a spot** and **Add ornament…** need **Settings > Modules > On the shelf** switched on. On a shelf of groups, such as series, **Pin to a spot** is only offered where the ornament stands between two groups.
 
 !clip ornament-pin | Pinning Baphomet from the Halloween pack, then nudging it along.
 

@@ -24,6 +24,8 @@ Elsewhere, the **#3** badge on a cover says where a book sits in its series. Cho
 
 On a spines shelf, set **View mode > Series boxes** and each series stands as an **open slipcase** holding its books, with a count of how many you've read, like "2 / 8". Pick the front: **Cover** (the first cover as a sticker), **Plain** (just the series name) or **Spines** (the books spine-out, with the first cover printed across them; every spine in a box shows its title, or, if one is too narrow, none do). Tap a box to open the series, its books face out in order.
 
+Once you've finished every book in a box (its count reads 8 / 8, say), it fades as a finished book does, when **Bookshelf > Settings > Cover display > Fade finished books > Show on spine shelves** is on.
+
 On a Covers or List shelf, **View mode > Series boxes** is **On** or **Off**: each series gets one tile, on a shelf of books and inside an author or other group.
 
 A series with only one book on the shelf stays an ordinary book.
