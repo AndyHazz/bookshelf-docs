@@ -104,7 +104,7 @@ This is KOReader's own setting, not a Bookshelf one. In KOReader's **file browse
 :   How many rows the shelf menu has, 1 to 3. With one row the menu turns pages when your shelves don't fit; with two or three they spread over the rows, and it only pages if they still don't fit. Default: 1.
 
 **Rounded corners**
-:   Rounds the corners of the shelf menu. Drilled into a shelf, the left end of the breadcrumb is rounded. Default: off.
+:   Rounds the corners of the shelf menu. A selected currently reading or micro modules button keeps its top corner square. Drilled into a shelf, the left end of the breadcrumb is rounded. Default: on.
 
 One row per shelf
 :   Each of your top-level shelves, with a tick when it is shown. **Tap** a row to open that shelf's [shelf editor](#the-shelf-editor). **Long-press** it to show or hide the shelf. This is the only place to hide a shelf. Shelves inside a shelf of shelves are not listed. A grey line at the foot says the same: **Tap a shelf to edit it. Long-press to show or hide it.**
@@ -587,10 +587,16 @@ The buttons that open the start menu while reading are under **Advanced > While 
 :   **Show**; **Hide**, where the shelf uses the bar's space (swipe to turn pages, and open the menu from KOReader's menu or a gesture); or **Invisible buttons**, where the bar isn't drawn but its buttons still work where they were, and moving into it with the keys shows it. Both hidden choices show the bar while you select books. Default: Show.
 
 **Page turn animation: *speed***
-:   A wipe when you turn shelf pages (e-ink only): **Off**, **Fast**, **Normal** or **Slow**. Default: Fast.
+:   A wipe when you turn shelf pages (e-ink only): **Off**, **Fast**, **Normal** or **Smooth**. Default: Fast.
 
 **Start menu animation: *speed***
 :   The same for the start menu opening and closing. Default: Fast.
+
+**Full screen animation: *speed***
+:   The same for a shelf going full screen and back: the shelf wipes up over the top panel's space, and the panel wipes back down over it. Default: Normal.
+
+**Use the screen's own sweep**
+:   Only on a device with a patch that lets its screen sweep pages across by itself, which the animations above then use. Off shows the software wipe that other devices use. Night mode always uses the software wipe. Default: on.
 
 **Closing book notification**
 :   Shows "Closing book…" while a book closes. Default: on.
@@ -710,7 +716,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
     - **Disable spine mode shadows**: flat spines with no shadows. Default: off.
     - **Plank designs: *plank***: off draws a plain plank colour instead of the plank picture. Default: on.
     - **Close books in the background**: shows the shelf at once when you leave a book and finishes closing it later. Default: on.
-    - **Anti-ghosting: *mode***: how hard the shelf works against the faint ghosts e-ink leaves behind. **Off**: no flashes of its own. **Auto**: shelf page turns flash clean as often as KOReader's own **Full refresh rate** (**Screen > E-ink settings**). **Ghostbusters**: every change that can leave a ghost flashes clean, just the part of the screen that changed: page turns, switching shelves, opening and closing the shelf, closing a menu or popup over it, waking from the screensaver, and the whole screen when you change theme. A page that flashes skips its animation. E-ink only. Default: Off (Auto if you had **Use E-ink refresh rate for shelf pages** on).
+    - **Anti-ghosting: *mode***: how hard the shelf works against the faint ghosts e-ink leaves behind. **Off**: no flashes of its own. **Auto**: shelf page turns flash clean as often as KOReader's own **Full refresh rate** (**Screen > E-ink settings**). **Ghostbusters**: every change that can leave a ghost flashes clean, just the part of the screen that changed: page turns, switching shelves, opening and closing the shelf, closing a menu or popup over it, waking from the screensaver, and the whole screen when you change theme. A page turn that flashes keeps its animation. E-ink only. Default: Off (Auto if you had **Use E-ink refresh rate for shelf pages** on).
     - **Compiled code cache**: keeps a compiled copy of Bookshelf's code, so KOReader starts faster (about half a second on a Kindle Paperwhite). Turn it off if Bookshelf has trouble starting. Bookshelf turns it off by itself if it fails to start twice in a short time. Takes effect when KOReader restarts. Default: on.
     - **Pre-warm shelf cache**: gets each shelf ready in the background after launch. Default: on.
     - **"Latest" walk depth**: how many folders deep the Latest source looks, 1 to 99. Default: 3.
@@ -907,6 +913,9 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 
 **Book sizes** (Spines)
 :   **Varied**: height from the cover's shape and thickness from the page count. **Equal height**: every book at one height, with its own cover shape and thickness, so a face-out is as wide as its cover. **Same**: every book, face-out ones too, at one size. Default: Varied.
+
+**Untidy shelf** (Spines)
+:   **Off**; **Spines**, where now and then a book leans on its neighbour; **Stacks**, where each book in a pile of flat books rests a little askew; or **Both**. A leaning book takes a little more room, so a row may hold fewer books. Default: Off.
 
 **Book binding** (Spines)
 :   **Hardback**, the classic look, or **Paperback**, with thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. Default: Hardback.

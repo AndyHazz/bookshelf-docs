@@ -75,7 +75,7 @@ On spines, **View mode > Arrange books** still opens Arrange there, for **Face o
 
 ### Books lying flat
 
-On a spines shelf, books you lay flat next to each other pile into one stack, the way books end up on a real shelf. Each book in a stack still works like its spine: **tap** it to open it, and on a collection's shelf **long-press** it to pick it up and move it, or to stand it back up with **Lay flat**. On any other Spines shelf, stand it back up from [Arrange books](../use/shelf-styles.md#arrange-books). Move a flat book next to another stack and it joins that pile.
+On a spines shelf, books you lay flat next to each other pile into one stack, the way books end up on a real shelf, up to the full height of the row. Each book in a stack still works like its spine: **tap** it to open it, and on a collection's shelf **long-press** it to pick it up and move it, or to stand it back up with **Lay flat**. On any other Spines shelf, stand it back up from [Arrange books](../use/shelf-styles.md#arrange-books). Move a flat book next to another stack and it joins that pile.
 
 A collection KOReader sorts itself (by title, say) isn't in an order of your own yet. Arrange opens and says so: **Place by hand** starts from the order on screen and turns KOReader's own sorting of that collection off.
 

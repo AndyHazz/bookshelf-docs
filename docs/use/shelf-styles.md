@@ -124,6 +124,7 @@ Tap a spine and the book lifts off the shelf into the top panel. Tap it again to
 | **Rows** | How many shelves fit on the screen. **Auto** fits the space. |
 | **Thickness** | Fatter or thinner spines across the board, 60% to 200% (100% to begin with). |
 | **Book sizes** | **Varied** takes each book's height from its cover and thickness from its page count. **Equal height** stands every book at one height, keeping its own width and thickness, so a landscape book facing out shows its whole cover. **Same** stands every book at one size. |
+| **Untidy shelf** | **Spines** leans a book on its neighbour now and then, **Stacks** sets each book in a flat pile a little askew, **Both** does both. Off to begin with. |
 | **Book binding** | **Hardback** or **Paperback**: thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. |
 | **Series boxes** | Stands each series as an open slipcase holding its books, with a read count: **Cover** puts the first cover on the front, **Plain** just the series name, **Spines** the books spine-out with the first cover across them. Tap one to open the series. |
 | **Author on spine** | **On** prints the author under the title. |

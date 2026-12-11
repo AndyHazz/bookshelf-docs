@@ -92,8 +92,9 @@ On e-ink, Bookshelf can wipe across the screen as it changes, so a change reads 
 
 - **Page turn animation**: shelf page turns, and paging the shelf menu.
 - **Start menu animation**: the start menu opening and closing.
+- **Full screen animation**: a shelf going full screen and back, wiping up over the top panel's space and back down.
 
-Each can be **Off**, **Fast** (the default), **Normal** or **Slow**. They only show on e-ink screens.
+Each can be **Off**, **Fast**, **Normal** or **Smooth**. Page turns and the start menu start on **Fast**, full screen on **Normal**. They only show on e-ink screens.
 
 <div class="shots" markdown>
 

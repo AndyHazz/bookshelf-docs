@@ -4,9 +4,26 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 6.8.0</span>
+<span class="tag">These pages describe Bookshelf 6.9.0</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 6.9.0
+
+**Untidy shelf**
+:   **View mode > Untidy shelf** on a Spines shelf: **Spines** leans a book on its neighbour now and then, **Stacks** sets each book in a flat pile a little askew, **Both** does both. Off by default. [More](../use/shelf-styles.md#spines)
+
+**Search MangaDex from any shelf**
+:   While MangaDex is on, every shelf's search offers **Search MangaDex** beside **Search my library**. [More](../organise/mangadex.md)
+
+**Full screen animation**
+:   Going full screen and back wipes up and down. **Settings > Behavior > Full screen animation**. [More](../customise/layout.md#animations)
+
+**Animations in flashes**
+:   With **Anti-ghosting** set to **Ghostbusters**, page turns, full screen shelves and the start menu keep their animation instead of a plain flash. **Slow** is now **Smooth**. [More](menus.md#advanced)
+
+**Rounded corners by default**
+:   **Edit shelf menu… > Rounded corners** is on unless you turned it off. [More](../organise/shelves.md#reorder-hide-and-rename)
 
 ## 6.8.0
 
@@ -237,7 +254,7 @@ Full release notes for every version are on [GitHub Releases](https://github.com
 :   The cover cache keeps the covers you use, and ornaments no longer push them out. Devices with little memory use a smaller cache.
 
 **Home's default**
-:   Home shows every book flattened, newest added or opened first, if you have never edited your shelves. [More](../organise/shelves.md)
+:   Home shows every book flattened, newest added or opened first, if you have never edited your shelves. [More](../organise/shelves.md#reorder-hide-and-rename)
 
 **What a theme pack leaves out**
 :   A theme pack's missing parts (wallpaper, plank, colours) come from **Plain**, not your Custom theme. [More](../customise/themes.md)

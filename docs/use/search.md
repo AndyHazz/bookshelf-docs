@@ -47,3 +47,4 @@ Two switches under **Bookshelf > Settings > Library & search**:
 
 - **Tap the page counter** and type a letter to jump to it on the shelf.
 - On an [online catalogue](../organise/opds.md) shelf, the magnifier searches the catalogue itself, with **Search my library** alongside.
+- While [MangaDex](../organise/mangadex.md) is on, any shelf's search offers **Search MangaDex** beside **Search my library**.

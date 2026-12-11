@@ -44,7 +44,7 @@ A new MangaDex shelf stands every title face out at one height, each title as a 
 
 Titles not on your device yet carry a cloud on their cover. A shelf of a long list keeps loading more as you go. **Tap a title** to open it: its volumes stand as books, and chapters that aren't in a volume yet stand on their own.
 
-The magnifier on a MangaDex shelf searches MangaDex, or your own library.
+The magnifier on a MangaDex shelf searches MangaDex, or your own library. On any other shelf, the search offers **Search MangaDex** beside **Search my library**, and the results open on the shelf you're on.
 
 **Long-press a title** for its details: the description, what it's tagged with, **Reading status…** and **Follow / unfollow** when you're signed in, and buttons for **More like this**, its related titles and its authors, each opening that list on the shelf.
 

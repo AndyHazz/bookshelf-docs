@@ -12,7 +12,7 @@ description: Turning pages, switching shelves, drilling into folders and series,
 
 **Settings > Behavior > Footer bar** can hide the footer and give its space to the shelf, or keep its buttons where they are without drawing them (**Invisible buttons**).
 
-On e-ink, a page turn plays as a quick wipe across the screen. Its speed is under **Bookshelf > Settings > Behavior > Page turn animation**: **Off**, **Fast**, **Normal** or **Slow**.
+On e-ink, a page turn plays as a quick wipe across the screen. Its speed is under **Bookshelf > Settings > Behavior > Page turn animation**: **Off**, **Fast**, **Normal** or **Smooth**.
 
 ## Go to a page, a letter or a book
 
