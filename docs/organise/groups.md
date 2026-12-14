@@ -32,6 +32,16 @@ A series with only one book on the shelf stays an ordinary book.
 
 A series can keep its own look on every shelf: **long-press its box** and choose **Box style** (**Same as shelf**, **Cover**, **Plain** or **Spines**), or **Box colors…** for its own background and name colour.
 
+### Series within a series
+
+Some worlds span several series: Robin Hobb's Realm of the Elderlings holds the Farseer, Liveship Traders and Tawny Man trilogies, among others. Name each one after the world, a dot, then its own name, such as "Realm of the Elderlings.Farseer", the way [Calibre names sub-groups](https://manual.calibre-ebook.com/sub_groups.html), and turn on **Bookshelf > Settings > Library & search > Nested series**.
+
+The **Series** shelf then shows one "Realm of the Elderlings" stack. Open it and each series inside is a box of its own, named "Farseer" and so on, on Covers, List and spines shelves alike. Tap a box for its books in order.
+
+A world needs at least two series inside it to be gathered; a name with a single dotted part stays as it is. Names that only look dotted, like "Mr. Monk" or "Book 1.5", are never split.
+
+In Calibre, choose the Series column under **Preferences > Look & feel > Tag browser > Hierarchy and searching** and the same names show as a tree there too.
+
 !shot series-boxes | Series boxes on a spines shelf, with read counts
 
 </div>
