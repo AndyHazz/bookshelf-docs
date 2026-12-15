@@ -152,6 +152,8 @@
         autoplay = !autoplay;
         writeAuto(autoplay);
         syncSwitch();
+        // showcase.js stops or starts the home page's drifting wall.
+        document.dispatchEvent(new CustomEvent("bs-autoplay", { detail: { on: autoplay } }));
         if (!autoplay) clips.forEach(function (c) { if (!c.v.paused) pause(c); });
         else pick();
       });

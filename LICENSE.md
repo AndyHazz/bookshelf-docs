@@ -13,6 +13,7 @@ Artwork from Bookshelf's paid theme packs is shown here to describe the packs. I
 - everything in `docs/assets/shop/`;
 - the plank images in `docs/assets/ui/planks/`, except `oak-*`, which ships free with Bookshelf;
 - the stills `docs/stills/ukiyo-e-*`, `docs/stills/planks-*` and `docs/stills/pack-*`, and the screenshots `docs/shots/pack-*`;
+- the theme showcase images in `docs/assets/showcase/` (`pack-*` and `look-*`);
 - the clips `docs/clips/pack-ukiyo-e.*`, `docs/clips/pack-planks.*`, `docs/clips/themes.*`, `docs/clips/ornaments.*`, and the Halloween pack's appearances in `docs/clips/highlights.*`, `docs/clips/module-editor.*`, `docs/clips/shelf-modules.*`, `docs/clips/shelf-module.*`, `docs/clips/shelf-module-reader.*`, `docs/clips/top-panel-modules.*`, `docs/clips/ornament-pin.*` and `docs/clips/copy-move-shelf.*`;
 - any other image or clip that shows ornaments, wallpapers or planks from a paid pack.
 

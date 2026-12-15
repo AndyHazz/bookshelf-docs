@@ -6,7 +6,9 @@ hide:
   - toc
 ---
 
-<div class="bs-hero" markdown>
+<div class="bs-hero bs-wallhero" markdown>
+
+<div class="bs-wall" data-assets="assets/" data-rows="3"></div>
 
 <div markdown>
 
@@ -22,6 +24,10 @@ hide:
 [See what it can do](use/index.md){ .md-button }
 
 </div>
+
+</div>
+
+<div class="bs-tour" markdown>
 
 !clip tour | alt: Tap a book on any shelf to see it up top, then switch to spines, go full screen and pinch to resize.
 
@@ -212,6 +218,8 @@ Buying a pack is one way to support Bookshelf's development. If you'd just like 
 
 </div>
 
+<div class="bs-reveal" data-assets="assets/" markdown>
+
 <div class="clips shop-shots" markdown>
 
 !still pack-mistwood | **Mistwood**: a black tower, a misty forest, and a little gold and blood.
@@ -219,6 +227,8 @@ Buying a pack is one way to support Bookshelf's development. If you'd just like 
 !still pack-totally-80s | **Totally 80s**: toys and tapes from the decade.
 
 !still pack-sewing-room | **Sewing Room**: cosy, on a patchwork shelf.
+
+</div>
 
 </div>
 

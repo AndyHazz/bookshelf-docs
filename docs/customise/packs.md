@@ -20,9 +20,11 @@ Packs are sold through the Ko-fi shop. Buying one is one way to support Bookshel
 
 </div>
 
+<div class="bs-reveal" data-assets="../../assets/">
 <div class="squares">
 <img src="../../assets/shop/ukiyo-e.jpg" alt="The Ukiyo-e pack">
 <img src="../../assets/shop/planks.jpg" alt="The Planks pack">
+</div>
 </div>
 
 </div>

@@ -57,6 +57,7 @@ extra_css:
 extra_javascript:
   - javascripts/clips.js
   - javascripts/tabs.js
+  - javascripts/showcase.js
 
 markdown_extensions:
   - admonition

@@ -1,0 +1,244 @@
+{
+ "version": 1,
+ "shop": "https://ko-fi.com/andyhazz/shop",
+ "packs": [
+  {
+   "name": "Festive",
+   "slug": "festive",
+   "line": "Festive vibes, with 27 ornaments, a light and dark background and a plank.",
+   "shots": {
+    "light": "showcase/pack-festive-light.webp",
+    "dark": "showcase/pack-festive-dark.webp",
+    "grey": "showcase/pack-festive-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-festive-light-s.webp",
+    "dark": "showcase/pack-festive-dark-s.webp",
+    "grey": "showcase/pack-festive-grey-s.webp"
+   },
+   "chip": "showcase/pack-festive-chip.webp"
+  },
+  {
+   "name": "Potted",
+   "slug": "potted",
+   "line": "Victorian botany in modern pots. Includes a sleep screen.",
+   "shots": {
+    "light": "showcase/pack-potted-light.webp",
+    "dark": "showcase/pack-potted-dark.webp",
+    "grey": "showcase/pack-potted-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-potted-light-s.webp",
+    "dark": "showcase/pack-potted-dark-s.webp",
+    "grey": "showcase/pack-potted-grey-s.webp"
+   },
+   "chip": "showcase/pack-potted-chip.webp"
+  },
+  {
+   "name": "Manga Days",
+   "slug": "manga-days",
+   "line": "Ink, screentone and after-school snacks. Includes a sleep screen.",
+   "shots": {
+    "light": "showcase/pack-manga-days-light.webp",
+    "dark": "showcase/pack-manga-days-dark.webp",
+    "grey": "showcase/pack-manga-days-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-manga-days-light-s.webp",
+    "dark": "showcase/pack-manga-days-dark-s.webp",
+    "grey": "showcase/pack-manga-days-grey-s.webp"
+   },
+   "chip": "showcase/pack-manga-days-chip.webp"
+  },
+  {
+   "name": "Orbital",
+   "slug": "orbital",
+   "line": "Ring worlds, starships and curios from a far-future utopia. Includes a sleep screen.",
+   "shots": {
+    "light": "showcase/pack-orbital-light.webp",
+    "dark": "showcase/pack-orbital-dark.webp",
+    "grey": "showcase/pack-orbital-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-orbital-light-s.webp",
+    "dark": "showcase/pack-orbital-dark-s.webp",
+    "grey": "showcase/pack-orbital-grey-s.webp"
+   },
+   "chip": "showcase/pack-orbital-chip.webp"
+  },
+  {
+   "name": "Pixel Quest",
+   "slug": "pixel-quest",
+   "line": "16-bit pixel adventures, with 27 ornaments, a background, a plank and a sleep screen.",
+   "shots": {
+    "light": "showcase/pack-pixel-quest-light.webp",
+    "dark": "showcase/pack-pixel-quest-dark.webp",
+    "grey": "showcase/pack-pixel-quest-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-pixel-quest-light-s.webp",
+    "dark": "showcase/pack-pixel-quest-dark-s.webp",
+    "grey": "showcase/pack-pixel-quest-grey-s.webp"
+   },
+   "chip": "showcase/pack-pixel-quest-chip.webp"
+  },
+  {
+   "name": "Mistwood",
+   "slug": "mistwood",
+   "line": "A black tower, a misty forest, and a little gold and blood. Includes a sleep screen.",
+   "shots": {
+    "light": "showcase/pack-mistwood-light.webp",
+    "dark": "showcase/pack-mistwood-dark.webp",
+    "grey": "showcase/pack-mistwood-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-mistwood-light-s.webp",
+    "dark": "showcase/pack-mistwood-dark-s.webp",
+    "grey": "showcase/pack-mistwood-grey-s.webp"
+   },
+   "chip": "showcase/pack-mistwood-chip.webp"
+  },
+  {
+   "name": "Totally 80s",
+   "slug": "totally-80s",
+   "line": "Totally 80s toys, with 27 ornaments, a light and dark background and a plank.",
+   "shots": {
+    "light": "showcase/pack-totally-80s-light.webp",
+    "dark": "showcase/pack-totally-80s-dark.webp",
+    "grey": "showcase/pack-totally-80s-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-totally-80s-light-s.webp",
+    "dark": "showcase/pack-totally-80s-dark-s.webp",
+    "grey": "showcase/pack-totally-80s-grey-s.webp"
+   },
+   "chip": "showcase/pack-totally-80s-chip.webp"
+  },
+  {
+   "name": "Sewing Room",
+   "slug": "sewing-room",
+   "line": "A cosy sewing room, with 27 ornaments, a light and dark background and a plank.",
+   "shots": {
+    "light": "showcase/pack-sewing-room-light.webp",
+    "dark": "showcase/pack-sewing-room-dark.webp",
+    "grey": "showcase/pack-sewing-room-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-sewing-room-light-s.webp",
+    "dark": "showcase/pack-sewing-room-dark-s.webp",
+    "grey": "showcase/pack-sewing-room-grey-s.webp"
+   },
+   "chip": "showcase/pack-sewing-room-chip.webp"
+  },
+  {
+   "name": "Macabre",
+   "slug": "macabre",
+   "line": "Dark and macabre public-domain art: 56 ornaments, a background and a plank.",
+   "shots": {
+    "dark": "showcase/pack-macabre-dark.webp",
+    "grey": "showcase/pack-macabre-grey.webp"
+   },
+   "small": {
+    "dark": "showcase/pack-macabre-dark-s.webp",
+    "grey": "showcase/pack-macabre-grey-s.webp"
+   },
+   "chip": "showcase/pack-macabre-chip.webp"
+  },
+  {
+   "name": "Ukiyo-e",
+   "slug": "ukiyo-e",
+   "line": "Japanese woodblock prints from museum collections, with 27 ornaments, a background and a plank.",
+   "shots": {
+    "light": "showcase/pack-ukiyo-e-light.webp",
+    "grey": "showcase/pack-ukiyo-e-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-ukiyo-e-light-s.webp",
+    "grey": "showcase/pack-ukiyo-e-grey-s.webp"
+   },
+   "chip": "showcase/pack-ukiyo-e-chip.webp"
+  },
+  {
+   "name": "Halloween",
+   "slug": "halloween",
+   "line": "Spooky Halloween vibes, with 18 ornaments and a background.",
+   "shots": {
+    "dark": "showcase/pack-halloween-dark.webp",
+    "grey": "showcase/pack-halloween-grey.webp"
+   },
+   "small": {
+    "dark": "showcase/pack-halloween-dark-s.webp",
+    "grey": "showcase/pack-halloween-grey-s.webp"
+   },
+   "chip": "showcase/pack-halloween-chip.webp"
+  },
+  {
+   "name": "Autumn",
+   "slug": "autumn",
+   "line": "Cosy autumn vibes, with 18 ornaments.",
+   "shots": {
+    "light": "showcase/pack-autumn-light.webp",
+    "dark": "showcase/pack-autumn-dark.webp",
+    "grey": "showcase/pack-autumn-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-autumn-light-s.webp",
+    "dark": "showcase/pack-autumn-dark-s.webp",
+    "grey": "showcase/pack-autumn-grey-s.webp"
+   },
+   "chip": "showcase/pack-autumn-chip.webp"
+  },
+  {
+   "name": "Planks",
+   "slug": "planks",
+   "line": "Fresh timber: nine shelf plank designs.",
+   "shots": {
+    "light": "showcase/pack-planks-light.webp",
+    "dark": "showcase/pack-planks-dark.webp",
+    "grey": "showcase/pack-planks-grey.webp"
+   },
+   "small": {
+    "light": "showcase/pack-planks-light-s.webp",
+    "dark": "showcase/pack-planks-dark-s.webp",
+    "grey": "showcase/pack-planks-grey-s.webp"
+   },
+   "extra": true,
+   "chip": "showcase/pack-planks-chip.webp"
+  }
+ ],
+ "looks": [
+  "showcase/look-autumn-dark-recent.webp",
+  "showcase/look-autumn-home.webp",
+  "showcase/look-cherry-coverboxes.webp",
+  "showcase/look-driftwood-shelves.webp",
+  "showcase/look-ebony-same.webp",
+  "showcase/look-eighties-genres.webp",
+  "showcase/look-festive-dark-list2.webp",
+  "showcase/look-festive-holiday.webp",
+  "showcase/look-halloween-crime.webp",
+  "showcase/look-halloween-onerow.webp",
+  "showcase/look-leafy-modules-covers.webp",
+  "showcase/look-macabre-list.webp",
+  "showcase/look-mahogany-list3.webp",
+  "showcase/look-manga-covers.webp",
+  "showcase/look-manga-genres-collage.webp",
+  "showcase/look-maple-authors-stack.webp",
+  "showcase/look-mistwood-boxes.webp",
+  "showcase/look-oak-folders.webp",
+  "showcase/look-orbital-modules.webp",
+  "showcase/look-orbital-plain-boxes.webp",
+  "showcase/look-pine-flat.webp",
+  "showcase/look-pixel-modules.webp",
+  "showcase/look-plain-dark-list.webp",
+  "showcase/look-plain-tiny-covers.webp",
+  "showcase/look-potted-eink-text.webp",
+  "showcase/look-potted-paperbacks.webp",
+  "showcase/look-sewing-series.webp",
+  "showcase/look-teak-dark-tall.webp",
+  "showcase/look-teak-decades.webp",
+  "showcase/look-ukiyo-eink.webp",
+  "showcase/look-ukiyo-plays.webp",
+  "showcase/look-walnut-dense.webp",
+  "showcase/look-zebrano-crime100.webp"
+ ]
+}
