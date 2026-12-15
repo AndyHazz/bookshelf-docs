@@ -90,7 +90,7 @@ hide:
 
 </div>
 
-## Your shelf, your way
+## Check your shelf out
 
 <div class="clips" markdown>
 
