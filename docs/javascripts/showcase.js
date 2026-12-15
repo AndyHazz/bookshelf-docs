@@ -85,11 +85,23 @@
     }
     if (!all.length) return;
     var rows = Math.max(1, Math.min(4, parseInt(mount.getAttribute("data-rows"), 10) || 3));
+    // The middle row, the one most in view, carries every screen; the rows
+    // around it take turns with the rest, from further along, so what passes
+    // above or below also comes through the middle.
+    var mid = Math.floor((rows - 1) / 2), others = rows - 1;
     var plane = el("div", "bs-plane");
     for (var r = 0; r < rows; r++) {
+      var mine;
+      if (r === mid) mine = all;
+      else {
+        var k = r < mid ? r : r - 1;
+        var shift = Math.floor(all.length * (k + 1) / (others + 1));
+        var turned = all.slice(shift).concat(all.slice(0, shift));
+        mine = turned.filter(function (_x, i) { return i % others === k; });
+      }
       var row = el("div", "bs-row" + (r % 2 ? " bs-rev" : ""));
-      row.style.setProperty("--bs-dur", (64 + r * 11) + "s");
-      var mine = all.filter(function (_x, i) { return i % rows === r; });
+      // The same pace on every row, whatever its length: about 5 s a screen.
+      row.style.setProperty("--bs-dur", Math.round(mine.length * (5 + r * 0.6)) + "s");
       // Each row is its list twice: sliding by half loops without a seam.
       mine.concat(mine).forEach(function (path) { row.appendChild(frame(base, path)); });
       plane.appendChild(row);
@@ -111,12 +123,10 @@
     var bezel = el("div", "bs-bezel");
     var screen = el("div", "bs-screen");
     var under = img(base, packs[0].shots.light || packs[0].shots.dark || packs[0].shots.grey, "bs-shot");
-    var wipe = el("div", "bs-wipe");
-    var wipeImg = el("img", "bs-shot"); wipeImg.alt = ""; wipe.appendChild(wipeImg);
     var grey = el("div", "bs-grey");
     var greyImg = el("img", "bs-shot"); greyImg.alt = ""; grey.appendChild(greyImg);
     var handle = el("div", "bs-handle");
-    screen.appendChild(under); screen.appendChild(wipe); screen.appendChild(grey); screen.appendChild(handle);
+    screen.appendChild(under); screen.appendChild(grey); screen.appendChild(handle);
     bezel.appendChild(screen);
     stage.appendChild(bezel);
 
@@ -142,7 +152,7 @@
     side.appendChild(looks); side.appendChild(cmp);
     box.appendChild(stage); box.appendChild(side);
 
-    var cur = 0, look = "light", timer = null;
+    var cur = 0, look = "light";
     function shotOf(p, want) {
       var s = p.shots;
       if (want === "dark") return s.dark || s.light || s.grey;
@@ -176,17 +186,43 @@
       bDark.setAttribute("aria-pressed", look === "dark" ? "true" : "false");
       range.value = "100";
       var src = new URL(shotOf(p, look), base).href;
-      clearTimeout(timer);
       if (first || reduce.matches) {
+        screen.querySelectorAll(".bs-wipe").forEach(function (w) { w.remove(); });
         under.src = src;
         setCompare();
         return;
       }
-      wipeImg.src = src;
-      wipe.classList.remove("go");
-      void wipe.offsetWidth;
-      wipe.classList.add("go");
-      timer = setTimeout(function () { under.src = src; wipe.classList.remove("go"); }, 900);
+      // Each tap opens its own circle over the screen, so a quick second tap
+      // grows over the first while that one is still opening. A finished
+      // wipe hands its picture to the screen underneath, then it and any
+      // older wipe below it go.
+      var w = el("div", "bs-wipe");
+      var wi = el("img", "bs-shot"); wi.alt = ""; w.appendChild(wi);
+      screen.insertBefore(w, grey);
+      var started = false;
+      var start = function () {
+        if (started || !w.isConnected) return;
+        started = true;
+        void w.offsetWidth;
+        w.classList.add("go");
+        setTimeout(function () {
+          if (!w.isConnected) return;          // a later wipe already finished over it
+          under.src = src;
+          var done = function () {
+            if (!w.isConnected) return;
+            var n = w;
+            while (n) {
+              var prev = n.previousElementSibling;
+              if (n.classList && n.classList.contains("bs-wipe")) n.remove();
+              n = prev;
+            }
+          };
+          if (under.decode) under.decode().then(done, done); else done();
+        }, 900);
+      };
+      wi.onload = start;
+      wi.src = src;
+      if (wi.complete && wi.naturalWidth) start();
       setCompare();
     }
     packs.forEach(function (p, i) {
