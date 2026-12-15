@@ -25,10 +25,6 @@ hide:
 
 </div>
 
-</div>
-
-<div class="bs-tour" markdown>
-
 !clip tour | alt: Tap a book on any shelf to see it up top, then switch to spines, go full screen and pinch to resize.
 
 </div>

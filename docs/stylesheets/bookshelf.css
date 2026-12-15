@@ -1117,11 +1117,10 @@ html { scroll-padding-top: 2.8rem; scroll-padding-bottom: 5rem; }
 /* the home page hero: the living wall behind the words */
 .bs-wallhero {
   position: relative;
-  display: block;
   overflow: hidden;
   isolation: isolate;
   margin: .6rem 0 0;
-  padding: 3.2rem 2.6rem;
+  padding: 2.6rem 2.6rem;
   min-height: 27rem;
   border-radius: 14px;
   background: #16140f;
@@ -1131,7 +1130,6 @@ html { scroll-padding-top: 2.8rem; scroll-padding-bottom: 5rem; }
   position: absolute;
   inset: 0;
   z-index: -2;
-  perspective: 1400px;
   overflow: hidden;
 }
 .bs-wallhero::before {
@@ -1140,10 +1138,11 @@ html { scroll-padding-top: 2.8rem; scroll-padding-bottom: 5rem; }
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, #16140f 0%, #16140ff2 34%, #16140fb0 52%, #16140f30 78%, #16140f10 100%);
+  background: linear-gradient(90deg, #16140f 0%, #16140ff0 38%, #16140fa0 58%, #16140f60 100%);
   pointer-events: none;
 }
 .bs-wallhero > div:not(.bs-wall) { max-width: 33rem; }
+.bs-wallhero figure.clip { position: relative; }
 .bs-wallhero h1 { color: #fbf6ec; }
 .md-typeset .bs-wallhero .hand, .md-typeset .bs-wallhero .lead { color: #d9cfbf; }
 .md-typeset .bs-wallhero .tag { color: #16140f; background: #ece6da; }
@@ -1161,18 +1160,20 @@ html { scroll-padding-top: 2.8rem; scroll-padding-bottom: 5rem; }
   display: flex;
   flex-direction: column;
   gap: 16px;
-  transform: rotateX(14deg) rotateZ(-5deg);
+  transform: rotate(-5deg);
   transform-origin: 30% 50%;
 }
 .bs-row {
   display: flex;
   gap: 16px;
   width: max-content;
+  will-change: transform;
   animation: bs-drift var(--bs-dur, 70s) linear infinite;
 }
 .bs-row.bs-rev { animation-direction: reverse; }
 @keyframes bs-drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .bs-wall.bs-still .bs-row { animation: none; }
+.bs-wall.bs-away .bs-row { animation-play-state: paused; }
 @media (hover: hover) and (pointer: fine) {
   .bs-wallhero:hover .bs-row { animation-play-state: paused; }
 }
@@ -1184,15 +1185,21 @@ html { scroll-padding-top: 2.8rem; scroll-padding-bottom: 5rem; }
   padding: 7px 7px 13px;
   border-radius: 12px;
   background: #24221f;
-  box-shadow: 0 0 0 1px #3a3733, 0 14px 28px -10px #000;
+  box-shadow: 0 0 0 1px #3a3733;
 }
 .bs-frame img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 2px; }
 
-/* the tour clip, now under the hero */
-.md-typeset .bs-tour { max-width: 360px; margin: 2.4rem auto 0; }
 
 @media screen and (max-width: 60em) {
-  .bs-wallhero { padding: 15.5rem 1.4rem 2rem; min-height: 0; }
+  /* full bleed on a phone: edge to edge, straight under the header */
+  .bs-wallhero {
+    padding: 15.5rem 1.4rem 2.2rem;
+    min-height: 0;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-top: -2.6rem;
+    border-radius: 0;
+  }
   .bs-wallhero > .bs-wall { bottom: auto; height: 17rem; }
   .bs-wallhero::before { background: linear-gradient(180deg, #16140f00 0, #16140f30 8rem, #16140fe0 15rem, #16140f 17rem); }
   .bs-plane { top: -18%; left: -10%; width: 150%; transform: rotateX(12deg) rotateZ(-6deg); }

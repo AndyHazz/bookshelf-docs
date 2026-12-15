@@ -111,6 +111,12 @@
     mount.appendChild(plane);
     mount.classList.add("bs-ready");
     syncMotion();
+    // No drifting while the hero is scrolled out of sight.
+    if (window.IntersectionObserver) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { mount.classList.toggle("bs-away", !e.isIntersecting); });
+      }).observe(mount);
+    }
   }
 
   // ---- the reveal ----
