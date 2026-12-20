@@ -51,6 +51,7 @@ hooks:
   - hooks/clips.py
   - hooks/repo_facts.py
   - hooks/social.py
+  - hooks/offline.py
 
 extra_css:
   - stylesheets/bookshelf.css

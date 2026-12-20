@@ -1,0 +1,73 @@
+/* The offline guide's look, for Bookshelf's viewer (KOReader's MuPDF HTML
+   widget). Plain CSS only: MuPDF has no flexbox, grid, rounded corners,
+   background images or custom properties. The palette is the site's. */
+body { font-family: sans-serif; color: #1e1c19; line-height: 1.45; margin: 0; }
+p, ul, ol, dl, table { margin: 0.5em 0; }
+h1 { font-size: 1.75em; font-weight: bold; margin: 0.2em 0 0.5em 0; line-height: 1.2; }
+h2 { font-size: 1.3em; font-weight: bold; margin: 1.3em 0 0.4em 0; padding-bottom: 0.15em;
+     border-bottom: 1px solid #d8d0c2; }
+h3 { font-size: 1.1em; font-weight: bold; margin: 1em 0 0.3em 0; }
+h4 { font-size: 1em; font-weight: bold; margin: 0.8em 0 0.2em 0; }
+a, a[href] { color: #6e4320; text-decoration: underline; }
+strong, b { font-weight: bold; }
+em, i { font-style: italic; }
+hr { border: 0; border-top: 1px solid #d8d0c2; margin: 1em 0; }
+ul, ol { padding-left: 1.4em; }
+li { margin: 0.2em 0; }
+dt { font-weight: bold; margin-top: 0.6em; }
+dd { margin: 0.1em 0 0.4em 1.2em; }
+code, kbd, samp { font-family: monospace; font-size: 0.92em; background-color: #f3eee4; padding: 0 0.2em; }
+pre { font-family: monospace; font-size: 0.85em; background-color: #f3eee4; padding: 0.5em; white-space: pre-wrap; }
+kbd { border: 1px solid #b9b0a2; }
+mark { background-color: #f4e1b5; }
+
+/* The little labels: "Bookshelf for KOReader", "These pages describe ..." */
+.tag { font-size: 0.72em; font-weight: bold; color: #9a6232;
+       text-transform: uppercase; letter-spacing: 0.05em; }
+.lead { font-size: 1.1em; }
+.hand { font-style: italic; color: #9a6232; font-size: 1.15em; }
+
+/* Menu paths: Bookshelf > Settings > ... as pills */
+.crumbs { white-space: normal; }
+.crumbs .pill { font-weight: bold; }
+.crumbs .sep { color: #8a8378; }
+
+/* Pictures */
+figure { margin: 1em 0; text-align: center; }
+figure img { margin: 0 auto; }
+figcaption { font-size: 0.9em; color: #4a463f; margin-top: 0.35em; text-align: center; }
+figcaption.clip-title { font-weight: bold; color: #1e1c19; }
+figure.clip img.poster, figure.clip.still img, figure.device img { border: 10px solid #24221f; }
+figure.shot img { border: 1px solid #d8d0c2; }
+.steps { text-align: left; font-size: 0.9em; background-color: #f3eee4; padding: 0.3em 0.8em; margin: 0.5em 0; }
+.steps p { margin: 0.2em 0; font-weight: bold; }
+img.icon { height: 1em; width: 1em; vertical-align: middle; }
+.plankrow { margin: 1.4em 0; text-align: center; }
+.timbers { text-align: center; }
+.timber { margin: 0.6em 0; text-align: center; }
+.timber .tag { display: block; margin: 0.2em auto 0 auto; }
+
+/* Notes and tips */
+.admonition { border-left: 4px solid #9a6232; background-color: #f6f1e7; padding: 0.2em 0.8em; margin: 1em 0; }
+.admonition-title { font-weight: bold; margin: 0.3em 0; }
+.admonition.warning, .admonition.danger, .admonition.caution { border-left-color: #b54a1f; }
+.admonition.tip, .admonition.success { border-left-color: #4f7a3a; }
+.admonition.info, .admonition.note, .admonition.question { border-left-color: #3f6487; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #d8d0c2; padding: 0.25em 0.45em; text-align: left; vertical-align: top; }
+th { background-color: #f3eee4; font-weight: bold; }
+
+/* Tabs, laid out one after another */
+.tablabel { font-weight: bold; margin: 1em 0 0.3em 0; padding-bottom: 0.1em; border-bottom: 2px solid #9a6232; }
+.tabblock { margin-left: 0.4em; }
+
+/* Buttons and cards from the home page */
+/* MuPDF paints no background or border on inline text: plain bold links. */
+.md-button { font-weight: bold; }
+.md-button--primary { font-weight: bold; }
+.grid ul { list-style-type: none; padding-left: 0; }
+.grid li { border: 1px solid #d8d0c2; padding: 0.3em 0.8em; margin: 0.7em 0; }
+.grid li hr { display: none; }
+.bs-hero { margin-bottom: 1em; }
