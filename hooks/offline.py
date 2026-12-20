@@ -205,6 +205,38 @@ class Bundle:
                 sr["class"] = ["steps"]
         for el in soup.select(".bs-sr"):
             el.decompose()
+        # MuPDF shrinks a picture to whatever is left of the screen (the
+        # second of two stacked stills came out thumbnail-sized), and ignores
+        # page-break CSS. A table row is never shrunk: it moves to the next
+        # screen whole. So a group of stills goes side by side in a one-row
+        # table, as on the site, and every other clip, device screen and
+        # screenshot sits in a one-cell table of its own.
+        for group in soup.select("div.clips"):
+            figs = group.find_all("figure", recursive=False)
+            if len(figs) < 2:
+                continue
+            if all("still" in (f.get("class") or []) for f in figs):
+                table = soup.new_tag("table")
+                table["class"] = ["stillrow"]
+                tr = soup.new_tag("tr")
+                table.append(tr)
+                for f in figs:
+                    td = soup.new_tag("td")
+                    td["class"] = ["w%d" % len(figs)]
+                    tr.append(td)
+                    td.append(f.extract())
+                group.replace_with(table)
+        for fig in soup.select("figure.clip, figure.device, figure.shot"):
+            if fig.find_parent("table") is not None:
+                continue
+            table = soup.new_tag("table")
+            table["class"] = ["picture"]
+            tr = soup.new_tag("tr")
+            td = soup.new_tag("td")
+            table.append(tr)
+            tr.append(td)
+            fig.replace_with(table)
+            td.append(fig)
 
         # Planks and timber swatches: one composed picture each.
         for div in soup.select("div.timber"):
@@ -272,6 +304,23 @@ class Bundle:
             img["class"] = ["icon"]
             holder = svg.parent if svg.parent and "twemoji" in (svg.parent.get("class") or []) else svg
             holder.replace_with(img)
+            # An icon that opens a link (the step cards' arrows) goes in front
+            # of the link, so the underline starts at the words, not a space.
+            link = img.parent
+            if link is not None and link.name == "a" and link.contents and link.contents[0] is img:
+                img.extract()
+                text = link.contents[0] if link.contents else None
+                if isinstance(text, NavigableString):
+                    text.replace_with(text.lstrip())
+                link.insert_before(img)
+                link.insert_before(" ")
+            elif link is not None and link.name == "a" and link.contents and link.contents[-1] is img:
+                img.extract()
+                text = link.contents[-1] if link.contents else None
+                if isinstance(text, NavigableString):
+                    text.replace_with(text.rstrip())
+                link.insert_after(img)
+                link.insert_after(" ")
 
         # Images.
         for img in soup.find_all("img"):

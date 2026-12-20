@@ -73,3 +73,21 @@ th { background-color: #f3eee4; font-weight: bold; }
 .grid li { border: 1px solid #d8d0c2; padding: 0.3em 0.8em; margin: 0.7em 0; }
 .grid li hr { display: none; }
 .bs-hero { margin-bottom: 1em; }
+
+/* Pictures in tables, so MuPDF moves them to the next screen rather than
+   shrinking them: stills side by side (a group of clips on the site), and
+   one-cell tables round other clips and screenshots. */
+table.stillrow { width: 100%; border: 0; margin: 1em 0; }
+table.stillrow td { border: 0; padding: 0 0.4em; vertical-align: top; background-color: transparent; }
+table.stillrow td.w2 { width: 50%; }
+table.stillrow td.w3 { width: 33%; }
+table.stillrow figure { margin: 0; }
+table.stillrow figure.clip.still img { border-width: 6px; }
+table.stillrow figcaption { font-size: 0.8em; }
+
+/* MuPDF's monospace is a thin Courier: bold reads on e-ink. */
+code, kbd, samp, pre { font-weight: bold; color: #3a3631; }
+.badge { font-weight: bold; color: #9a6232; }
+table.picture { width: 100%; border: 0; margin: 1em 0; }
+table.picture td { border: 0; padding: 0; background-color: transparent; text-align: center; }
+table.picture figure { margin: 0; }
