@@ -94,6 +94,12 @@ def page_file(src_uri):
 
 # --- the rewrite -------------------------------------------------------------
 
+# SVG attribute names html.parser lower-cases.
+_SVG_CASE = {"viewbox": "viewBox", "preserveaspectratio": "preserveAspectRatio",
+             "gradientunits": "gradientUnits", "gradienttransform": "gradientTransform",
+             "patternunits": "patternUnits", "clippathunits": "clipPathUnits"}
+
+
 class Bundle:
     def __init__(self, config):
         self.site = Path(config["site_dir"])
@@ -183,6 +189,10 @@ class Bundle:
         # bold words: the separator gets room either side.
         for el in soup.select(".crumbs .sep"):
             el.string = " \u203a "
+        # Buttons side by side are plain links too, and MuPDF ignores margins
+        # on inline text: a dot between them keeps them apart.
+        for el in soup.select("a.md-button + a.md-button"):
+            el.insert_before(" \u00b7 ")
 
         # Clips: the poster, the title, and the step list made visible.
         for fig in soup.select("figure.clip"):
@@ -249,6 +259,12 @@ class Bundle:
         for svg in soup.find_all("svg"):
             if "xmlns" not in svg.attrs:
                 svg["xmlns"] = "http://www.w3.org/2000/svg"
+            # html.parser lower-cases attribute names, but SVG's are
+            # case-sensitive: without viewBox MuPDF draws nothing.
+            for el in [svg] + svg.find_all(True):
+                for low, name in _SVG_CASE.items():
+                    if low in el.attrs:
+                        el.attrs[name] = el.attrs.pop(low)
             data = str(svg).encode()
             key = hashlib.sha1(data).hexdigest()[:12]
             path = self.add(f"img/i{key}.svg", data)

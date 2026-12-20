@@ -8,7 +8,9 @@ h2 { font-size: 1.3em; font-weight: bold; margin: 1.3em 0 0.4em 0; padding-botto
      border-bottom: 1px solid #d8d0c2; }
 h3 { font-size: 1.1em; font-weight: bold; margin: 1em 0 0.3em 0; }
 h4 { font-size: 1em; font-weight: bold; margin: 0.8em 0 0.2em 0; }
-a, a[href] { color: #6e4320; text-decoration: underline; }
+/* MuPDF's own stylesheet colours a:link. A rule whose list starts with a
+   bare "a" loses to it whatever follows, so no plain "a" here. */
+a[href], a:link, a:visited { color: #6e4320; text-decoration: underline; }
 strong, b { font-weight: bold; }
 em, i { font-style: italic; }
 hr { border: 0; border-top: 1px solid #d8d0c2; margin: 1em 0; }
