@@ -58,7 +58,9 @@ img.icon { height: 1em; width: 1em; vertical-align: middle; }
 
 /* Tables */
 table { border-collapse: collapse; width: 100%; }
-th, td { border: 1px solid #d8d0c2; padding: 0.25em 0.45em; text-align: left; vertical-align: top; }
+/* No vertical-align on a cell: MuPDF starts it at the top anyway, and gives
+   the rule to the cell's own words, lifting them above bold and links. */
+th, td { border: 1px solid #d8d0c2; padding: 0.25em 0.45em; text-align: left; }
 th { background-color: #f3eee4; font-weight: bold; }
 
 /* Tabs, laid out one after another */
@@ -78,7 +80,7 @@ th { background-color: #f3eee4; font-weight: bold; }
    shrinking them: stills side by side (a group of clips on the site), and
    one-cell tables round other clips and screenshots. */
 table.stillrow { width: 100%; border: 0; margin: 1em 0; }
-table.stillrow td { border: 0; padding: 0 0.4em; vertical-align: top; background-color: transparent; }
+table.stillrow td { border: 0; padding: 0 0.4em; background-color: transparent; }
 table.stillrow td.w2 { width: 50%; }
 table.stillrow td.w3 { width: 33%; }
 table.stillrow figure { margin: 0; }
