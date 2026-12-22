@@ -1,6 +1,8 @@
 /* The offline guide's look, for Bookshelf's viewer (KOReader's MuPDF HTML
    widget). Plain CSS only: MuPDF has no flexbox, grid, rounded corners,
    background images or custom properties. The palette is the site's. */
+/* MuPDF's own page margin is 3em by 2em; the viewer has an edge already. */
+@page { margin: 0.5em 0.7em; }
 body { font-family: sans-serif; color: #1e1c19; line-height: 1.45; margin: 0; }
 p, ul, ol, dl, table { margin: 0.5em 0; }
 h1 { font-size: 1.75em; font-weight: bold; margin: 0.2em 0 0.5em 0; line-height: 1.2; }
