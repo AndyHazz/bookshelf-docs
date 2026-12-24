@@ -1,5 +1,5 @@
 ---
-description: Ready-made theme packs from the Ko-fi shop - Ukiyo-e woodblock prints and nine timber Planks - and how to install them.
+description: Ready-made theme packs from the Ko-fi shop - Ukiyo-e woodblock prints and nine timber Planks - and how to install them from a phone, a computer or a cable.
 ---
 
 # Theme packs
@@ -120,6 +120,34 @@ Choose one under **Theme > Plank**: the pack has its own tab, and the shelf chan
 
 ## Installing a pack
 
+### From a phone or computer
+
+No cable needed: your device shows a page that a phone or computer on the same Wi-Fi can open.
+
+<div class="walk" markdown>
+
+<div markdown>
+
+1. Buy and download the pack's zip from Ko-fi, on the phone or computer. Leave it zipped.
+2. On your device, open **Bookshelf > Online tools > Browse and install theme packs…**. **Add theme pack…** at the top of the Theme library has the same thing, as **Install from phone or computer**.
+3. Scan the QR code with your phone, or type the address into a browser. If the page asks for a code, it's the one on your device.
+4. Choose the zip and send it. The page and your device both show how it's getting on.
+5. Pick what to do with it: make it your **default theme**, use it on some shelves, or just install it. If the zip has sleep screens, they can become KOReader's.
+
+A bundle of several packs works too. Sending a pack you already have puts it back to the original.
+
+Tap **Stop** when you're done. It also stops by itself after ten minutes without use, or when the device sleeps. The page works only on your own network, and only with the code.
+
+</div>
+
+!shot install-panel | The address, QR code and code on your device
+
+</div>
+
+!shot pack-install-page | The page on your phone or computer
+
+### With a cable
+
 1. Download the pack's zip from Ko-fi and unzip it on your computer.
 2. Connect your e-reader and copy the pack's folder (`Ukiyo-e`, say) into `koreader/settings/bookshelf/ornaments/` on the device. On a Kobo that's inside `.adds/koreader`.
 3. Eject, and open your shelf. The pack is a new card in the **Theme library**.
@@ -127,7 +155,7 @@ Choose one under **Theme > Plank**: the pack has its own tab, and the shelf chan
 
 !shot pack-theme-library-ukiyo-e | The Ukiyo-e card in the Theme library.
 
-Packs need Bookshelf 5.3 or later. **Add theme pack…** at the top of the Theme library shows the exact folder on your device.
+**Add theme pack…** at the top of the Theme library shows the exact folder on your device.
 
 !!! note "Ornaments join your Custom theme too"
     Once a pack is installed, its ornaments are switched on in your **Custom theme** as well, so they may turn up on shelves that don't wear the pack. To keep them to the pack's own theme, open **Theme > Ornaments** on a Custom theme shelf, go to the pack's tab and tap **Select none**.

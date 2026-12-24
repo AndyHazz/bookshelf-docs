@@ -132,7 +132,7 @@ To hide them all at once, turn off **Bookshelf > Settings > Modules > On the she
 | **Clock** | The time. | **Follow KOReader**, **12-hour** or **24-hour**. |
 | **Analog clock** | A clock face. | **Small**, **Medium** or **Large**; **Show date**. |
 | **Battery** | Level and bar, and a cover battery where there is one. Tap for battery statistics. | |
-| **Quote of the day** | A highlight from your books. | **Tap**: a new quote, the bookmark list, or open the book at the quote. **Refresh**: once a day or every open. **Quotes from**: your highlights, quote files, or both. **Books left out**, **Highlight colors**, and **Scan library for highlights**. |
+| **Quote of the day** | A highlight from your books. | **Tap**: a new quote, the bookmark list, or open the book at the quote. **Refresh**: once a day or every open. **Quotes from**: your highlights, quote files, or both. **Books left out**, **Highlight colors**, **Highlight styles** (leave out underlined or struck-through ones, say), and **Scan library for highlights**. |
 | **Reading goals** | Daily, weekly, monthly and yearly targets, as many as the cell has room for: all in a row, two rows of two, or a stack. Tap to cycle when they don't all fit. | Which goals, their targets, and **Books read outside KOReader this year**. A book counts in the month you marked it finished. |
 | **Reading stats** | Time and pages today and this week. Needs KOReader's statistics plugin. | |
 | **Reading streak** | Your current and best streak, in days and weeks. Needs the statistics plugin. | **Tap action**: Reading calendar or Reading insight. |

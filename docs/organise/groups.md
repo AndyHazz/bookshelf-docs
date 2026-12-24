@@ -18,19 +18,25 @@ A book with several authors, genres or collections appears under each of them. T
 
 The **Series** shelf shows each series as a **Collage** of its covers, most recently read first. Open a series and its books are in order.
 
-Elsewhere, the **#3** badge on a cover says where a book sits in its series. Choose when it shows under **Bookshelf > Settings > Cover display > Show series #**: **Always**, **Within series folder** or **Never**.
+Elsewhere, the **#3** badge on a cover says where a book sits in its series. Choose when it shows under **Bookshelf > Settings > Cover display > Show series #**: **Always**, **Within series folder** or **Never**. **Show on books facing out**, on the same page, adds it to face-out books on spines shelves.
 
 ### Series boxes
 
 On a spines shelf, set **View mode > Series boxes** and each series stands as an **open slipcase** holding its books, with a count of how many you've read, like "2 / 8". Pick the front: **Cover** (the first cover as a sticker), **Plain** (just the series name) or **Spines** (the books spine-out, with the first cover printed across them; every spine in a box shows its title, or, if one is too narrow, none do). Tap a box to open the series, its books face out in order.
 
+**Lay flat** has no box: the series' books lie in loose stacks, side by side when one stack would be too tall, with the series' name and how many books it has on the edge of the shelf. Tap or long-press any book in a stack as you would its spine; tap the name to open the series.
+
+!shot series-lay-flat | Series boxes: Lay flat
+
 Once you've finished every book in a box (its count reads 8 / 8, say), it fades as a finished book does, when **Bookshelf > Settings > Cover display > Fade finished books > Show on spine shelves** is on.
+
+!shot series-boxes | Series boxes on a spines shelf, with read counts
 
 On a Covers or List shelf, **View mode > Series boxes** is **On** or **Off**: each series gets one tile, on a shelf of books and inside an author or other group.
 
 A series with only one book on the shelf stays an ordinary book.
 
-A series can keep its own look on every shelf: **long-press its box** and choose **Box style** (**Same as shelf**, **Cover**, **Plain** or **Spines**), or **Box colors…** for its own background and name colour.
+A series can keep its own look on every shelf: **long-press its box** and choose **Box style** (**Same as shelf**, **Cover**, **Plain**, **Spines** or **Lay flat**), or **Box colors…** for its own background and name colour.
 
 ### Series within a series
 
@@ -41,8 +47,6 @@ The **Series** shelf then shows one "Realm of the Elderlings" stack. Open it and
 A world needs at least two series inside it to be gathered; a name with a single dotted part stays as it is. Names that only look dotted, like "Mr. Monk" or "Book 1.5", are never split.
 
 In Calibre, choose the Series column under **Preferences > Look & feel > Tag browser > Hierarchy and searching** and the same names show as a tree there too.
-
-!shot series-boxes | Series boxes on a spines shelf, with read counts
 
 </div>
 
@@ -60,7 +64,7 @@ Add an **Authors** shelf for a stack per author, or **Author ›** (under **Just
 
 ### Author photos
 
-**Bookshelf > Settings > Library & search > Find author images online…** looks up a photo for each author without one, from Open Library, or Wikipedia when Open Library has none. Progress shows in the top panel's status line, with **Stop**. Nothing is downloaded until you ask. Each photo is cropped to a book cover's shape, so author stacks line up with the covers around them.
+**Bookshelf > Online tools > Find author images online…** looks up a photo for each author without one, from Open Library, or Wikipedia when Open Library has none. Progress shows in the top panel's status line, with **Stop**. Nothing is downloaded until you ask. Each photo is cropped to a book cover's shape, so author stacks line up with the covers around them.
 
 !shot:side author-menu | Long-press an author's stack
 

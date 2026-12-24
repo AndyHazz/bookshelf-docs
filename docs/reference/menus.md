@@ -34,13 +34,18 @@ Paths are written like **Bookshelf > Settings > Behavior**.
 | Show page counts or percent read on covers | **Bookshelf > Settings > Cover display > Page badge** |
 | Fit more rows on a list shelf | Shelf editor > **View mode** > **Rows**, or pinch the list |
 | Put a clock in the start menu | Long-press any start menu entry > plus > **Bookshelf module…** > **Clock** |
-| Fetch author photos | **Bookshelf > Settings > Library & search > Find author images online…** |
+| Fetch author photos | **Bookshelf > Online tools > Find author images online…** |
 | Give a folder or series a picture | Long-press it > **Set folder image…** (or series, author…) |
 | Fill in page counts | **Bookshelf > Settings > Library & search > Extract page counts…** |
 | Make every book face out | Shelf editor > **View mode** > **Face out** > **All books** (Spines only) |
-| Face out or lay flat one book | Shelf editor > **View mode** > **Arrange books** (Spines only), then tap the book and **Face out** or **Lay flat** |
+| Face out, lay flat or resize one book | Long-press it on a Spines shelf |
+| Change the colour of the spines | Shelf editor > **View mode** > **Book looks** > **Spine colors** |
+| Turn a shelf's tile into a picture | The editor of a shelf inside another > **Tile image** |
 | Put a shelf's books in your own order | Source > **Your own collection**, then long-press a book on the shelf |
-| Use Hardcover without a sync plugin | **Bookshelf > Hardcover enrichment > Hardcover API key** |
+| Use Hardcover without a sync plugin | **Bookshelf > Online tools > Hardcover > Hardcover API key** |
+| Install a theme pack without a cable | **Bookshelf > Online tools > Browse and install theme packs…** |
+| Read this guide on your device | **Bookshelf > Online tools > Bookshelf guide** |
+| Find a missing description | Long-press the book > **Description** > **Search online…** |
 | Back up or remove Bookshelf | See [Files, backup and removing](files.md) |
 | Start again with the default shelves | **Bookshelf > Settings > Advanced > Reset shelf menu to defaults** |
 
@@ -70,8 +75,8 @@ The rows of KOReader's **Bookshelf** tab, top to bottom.
 **Theme (*name*)**
 :   Themes, wallpaper, plank, ornaments and colours. Named after the theme the shelf on screen wears. See [Theme](#theme).
 
-**Hardcover enrichment**
-:   Linking books to Hardcover, and the connection to it. See [Hardcover enrichment](#hardcover-enrichment).
+**Online tools**
+:   Hardcover, MangaDex, theme packs, this guide offline, author photos, and where online searches look. See [Online tools](#online-tools).
 
 **Settings**
 :   Everything else. See [Settings](#settings).
@@ -248,7 +253,7 @@ Opened from **This shelf**, a shelf under **Other shelves**, **Default theme**, 
 !shot:side pack-theme-library | Theme library
 
 - Four cards a page: **Default theme** (for a shelf), **Custom theme**, **Plain**, then every theme pack. The built-in ones have a `*` before their name. Each card sums up what the theme brings and says **Edited** if you have changed it. Whatever a theme does not bring is Plain's: no wallpaper, the built-in plank and the default colours.
-- The strip under the title: **A-Z**, **Newest** (the packs most recently copied onto the device first) or **Last used**, then **Add theme pack…** (where to copy a pack folder, with the shop's QR code and link) and **Reset edited theme** (asks, then throws away your changes to the marked theme; greyed if there are none).
+- The strip under the title: **A-Z**, **Newest** (the packs most recently copied onto the device first) or **Last used**, then **Add theme pack…** (how to add one, with the shop's QR code and link, and **Install from phone or computer**) and **Reset edited theme** (asks, then throws away your changes to the marked theme; greyed if there are none).
 - **Tap** a card to use it. The shelf behind redraws and the library stays open.
 - **Long-press** an edited pack or Plain to reset it, after asking. One you have not changed says so.
 - The X in the title closes it (from the shelf editor, the back arrow goes back a page).
@@ -270,9 +275,33 @@ Plank browser
 Ornament collection
 :   Tabs **All**, then one per pack (marked **(off)** when the pack is off). A line under the grid says whose set the ticks are, for example "On Plain shelves: 12 of 443. Check a piece to add it, uncheck to take it off." Tap an ornament to add it to the theme on screen or take it off. Long-press for **Hide** / **Show** and **Delete…**, which removes the file. The strip has **Add ornaments…** (where to put files, with the shop's QR code and link; on the All tab), **Select all** and **Select none**; the X in the title closes it. Opened from an ornament's **Swap**, it is titled **Swap for** and has no ticks: tap the piece to swap in, from any pack. See [Ornaments](../customise/ornaments.md).
 
-## Hardcover enrichment
+## Online tools
 
-**Bookshelf > Hardcover enrichment**. Always there; the rows that need Hardcover are greyed out until Bookshelf can reach it, through a sync plugin or an API key. See [Hardcover](../organise/hardcover.md).
+**Bookshelf > Online tools**. Everything that goes online, in one place. Nothing here runs by itself: each row goes online only when you tap it.
+
+!shot:side online-tools-menu | Bookshelf > Online tools
+
+**Hardcover**
+:   Linking books to Hardcover, and the connection to it. See [below](#hardcover).
+
+**MangaDex**
+:   Manga shelves from MangaDex. See [below](#mangadex).
+
+**Bookshelf guide**
+:   This guide, kept on your device to read with no connection. See [below](#bookshelf-guide).
+
+**Browse and install theme packs…**
+:   Shows an address and a QR code. Open it on a phone or computer on the same Wi-Fi to see the packs in the shop and send one you've downloaded to your device. See [Theme packs](../customise/packs.md#from-a-phone-or-computer). Greyed out if this copy of KOReader can't run it.
+
+**Find author images online…**
+:   Looks up a photo for every author without one (Open Library, then Wikipedia). Progress and a **Stop** button show in the status line.
+
+**Cover search sources** / **Description search sources**
+:   Which sites **Search online…** asks in a book's menu: **Apple Books**, **Google Books** and **Open Library**, with **Wikidata** and **Hardcover** too for covers. With every one off, **Search online…** is greyed out. Default: all on.
+
+### Hardcover
+
+**Bookshelf > Online tools > Hardcover**. The rows that need Hardcover are greyed out until Bookshelf can reach it, through a sync plugin or an API key. See [Hardcover](../organise/hardcover.md).
 
 **Connected through *name* (*how*)** / **Not connected to Hardcover**
 :   A greyed status row: which plugin (or **Bookshelf**, with its own key) reaches Hardcover, and how: **API key**, **signed in, no API key** or **not signed in**.
@@ -303,6 +332,68 @@ Ornament collection
 
 **Manage Hardcover data**
 :   **Refresh ratings only**; **Refresh linked book details** (one request per book, cancellable); **Clear cache (keeps links)**; **Remove downloaded covers** (puts the originals back, keeps links); **Remove all Hardcover data** (unlinks everything and cannot be undone).
+
+### MangaDex
+
+**Bookshelf > Online tools > MangaDex**. Every row but the first and the last is greyed out until MangaDex shelves are on. See [MangaDex](../organise/mangadex.md#settings).
+
+**MangaDex shelves**
+:   Turns MangaDex shelves on or off. The first time, a note says where the manga comes from, with **Turn on**, and then it offers a shelf of popular manga. Default: off.
+
+**Language: *language***
+:   The language of the chapters shown. Default: English.
+
+**Content: *level***
+:   **Safe only**, **Safe and suggestive**, **Up to erotica (18+)** or **Everything, including mature (18+)**. The two 18+ levels ask you to type 18+. Not shown while a content lock is set in `mangadex.txt` (see [For parents](../organise/mangadex.md#for-parents)). Default: Safe only.
+
+**Show long-strip (webtoon) titles**
+:   Long-strip titles are made for scrolling on a phone; on an e-reader their pages come out tall and narrow. Default: off.
+
+**Hide titles with nothing to read**
+:   Leaves off licensed titles whose chapters only link to the publisher's own site. Default: on.
+
+**Hide titles that start part-way**
+:   Leaves off titles whose early chapters were taken down, so what's left starts at chapter 74, say. Default: on.
+
+**Whole volumes as one book**
+:   A title's numbered volumes are books, each downloaded as one file with its chapters in the table of contents. Chapters not in a volume yet stay single chapters. Off: every chapter is its own book. Default: on.
+
+**Data saver (smaller pages)**
+:   MangaDex's more compressed pages, about half the size, with little difference on e-ink. Default: on.
+
+**Cover in the downloaded file**
+:   Puts the cover in each whole volume you download, as its first page, so the file keeps its cover in other apps and after **Reset book data…**. A volume that already starts with its cover may show it twice. New downloads only; single chapters are left as they are. Default: on.
+
+**Download ahead: *N***
+:   **Off**, 1, 2, 3 or 5. When you open a downloaded volume or chapter, the next ones download in the background, ready for when there's no Wi-Fi. Default: off.
+
+**Download folder: *folder***
+:   Where downloads go. Tap to choose another folder. Default: a **MangaDex** folder in your home folder.
+
+**Sign in…** / **Signed in as *name***
+:   The first time, explains how to make a personal API client on mangadex.org, then asks for its client id and secret, your username and your password. If MangaDex refuses the sign-in, it says why. Signed in, a tap signs you out, after asking.
+
+**Sync reading to MangaDex**
+:   Marks the chapters you finish as read on your MangaDex account, and adds a title you download (as Plan to read) or start reading (as Reading) to your library there, unless you gave it another status on MangaDex. Greyed out until you sign in. Default: on.
+
+**Clear MangaDex cache**
+:   Forgets the lists, titles and covers fetched from MangaDex. Downloads stay.
+
+**About MangaDex shelves**
+:   Where the manga comes from, and who translates it.
+
+### Bookshelf guide
+
+**Bookshelf > Online tools > Bookshelf guide**
+
+**Read the guide**
+:   Opens it at the page you were last on. The menu at the top left has **Contents**, **On this page**, **Search**, **Home**, **Smaller text** and **Larger text**; **Back** and the pages either side are along the bottom. Swipe sideways or use the page buttons to read on. Videos are left out, with their steps written out instead. A link to a website offers a QR code to open on your phone.
+
+**Download the guide** / **Check for a newer guide**
+:   Asks the guide's website which version it has and downloads it if it's newer than yours, after saying how big it is. The guide is in English.
+
+**Delete the guide**
+:   Takes it off the device. You can download it again.
 
 ## Settings
 
@@ -338,7 +429,7 @@ If you upgraded from an older version and never edited the top panel, you have t
 **Rating (interactive)** has its own submenu instead of a line editor:
 
 **Show Hardcover rating when a book has one**
-:   Hardcover's public rating instead of yours, for linked books. The same switch as **Hardcover enrichment > Show Hardcover ratings**. Greyed out until Hardcover is connected. Default: off.
+:   Hardcover's public rating instead of yours, for linked books. The same switch as **Online tools > Hardcover > Show Hardcover ratings**. Greyed out until Hardcover is connected. Default: off.
 
 **Show your stars on all books** / **Show your stars on rated and finished books** / **Show your stars on rated books only**
 :   Which books show the row: every book (five empty stars to tap on an unrated one), books you've rated plus finished books waiting for a rating, or rated books only. Default: all books.
@@ -466,7 +557,7 @@ Each cover mark (from Progress bars down to Favorite icon or star rating) opens 
 :   **None**, **Pause badge**, **Faded cover** or **Both**. A faded book is see-through. Default: Both.
 
 **Show series #: *choice***
-:   The "#3" badge: **Always**, **Within series folder** or **Never**. Default: Within series folder (Always if you upgraded from an older version).
+:   The "#3" badge: **Always**, **Within series folder** or **Never**. **Show on books facing out** adds it to face-out books on spines shelves, in the corner (default: off). Default: Within series folder (Always if you upgraded from an older version).
 
 **Favorite icon or star rating: *choice***
 :   A mark in the cover's corner: **Heart (favorite)** or **Star (favorite)** on favourites, or **Stars (rating)**: every rated book shows its rating as a row of stars, closing up to fit on narrow covers. Turn it off with the two switches at the top. Default: Heart (favorite).
@@ -638,9 +729,6 @@ The buttons that open the start menu while reading are under **Advanced > While 
 **Image library: *folder***
 :   Where custom images for folders, series, authors and so on are kept. Default: `.bookshelf-images` in your home folder.
 
-**Find author images online…**
-:   Looks up a photo for every author without one (Open Library, then Wikipedia). Progress and a **Stop** button show in the status line.
-
 **Include folder names in search results**
 :   Default: off.
 
@@ -655,55 +743,6 @@ The buttons that open the start menu while reading are under **Advanced > While 
 
 **Sort Chinese text by pinyin**
 :   Default: off.
-
-### MangaDex
-
-**Bookshelf > Settings > MangaDex**. Every row but the first and the last is greyed out until MangaDex shelves are on. See [MangaDex](../organise/mangadex.md#settings).
-
-**MangaDex shelves**
-:   Turns MangaDex shelves on or off. The first time, a note says where the manga comes from, with **Turn on**, and then it offers a shelf of popular manga. Default: off.
-
-**Language: *language***
-:   The language of the chapters shown. Default: English.
-
-**Content: *level***
-:   **Safe only**, **Safe and suggestive**, **Up to erotica (18+)** or **Everything, including mature (18+)**. The two 18+ levels ask you to type 18+. Not shown while a content lock is set in `mangadex.txt` (see [For parents](../organise/mangadex.md#for-parents)). Default: Safe only.
-
-**Show long-strip (webtoon) titles**
-:   Long-strip titles are made for scrolling on a phone; on an e-reader their pages come out tall and narrow. Default: off.
-
-**Hide titles with nothing to read**
-:   Leaves off licensed titles whose chapters only link to the publisher's own site. Default: on.
-
-**Hide titles that start part-way**
-:   Leaves off titles whose early chapters were taken down, so what's left starts at chapter 74, say. Default: on.
-
-**Whole volumes as one book**
-:   A title's numbered volumes are books, each downloaded as one file with its chapters in the table of contents. Chapters not in a volume yet stay single chapters. Off: every chapter is its own book. Default: on.
-
-**Data saver (smaller pages)**
-:   MangaDex's more compressed pages, about half the size, with little difference on e-ink. Default: on.
-
-**Cover in the downloaded file**
-:   Puts the cover in each whole volume you download, as its first page, so the file keeps its cover in other apps and after **Reset book data…**. A volume that already starts with its cover may show it twice. New downloads only; single chapters are left as they are. Default: on.
-
-**Download ahead: *N***
-:   **Off**, 1, 2, 3 or 5. When you open a downloaded volume or chapter, the next ones download in the background, ready for when there's no Wi-Fi. Default: off.
-
-**Download folder: *folder***
-:   Where downloads go. Tap to choose another folder. Default: a **MangaDex** folder in your home folder.
-
-**Sign in…** / **Signed in as *name***
-:   The first time, explains how to make a personal API client on mangadex.org, then asks for its client id and secret, your username and your password. If MangaDex refuses the sign-in, it says why. Signed in, a tap signs you out, after asking.
-
-**Sync reading to MangaDex**
-:   Marks the chapters you finish as read on your MangaDex account, and adds a title you download (as Plan to read) or start reading (as Reading) to your library there, unless you gave it another status on MangaDex. Greyed out until you sign in. Default: on.
-
-**Clear MangaDex cache**
-:   Forgets the lists, titles and covers fetched from MangaDex. Downloads stay.
-
-**About MangaDex shelves**
-:   Where the manga comes from, and who translates it.
 
 ### Advanced
 
@@ -777,6 +816,9 @@ The strip under the title
 
 **Theme: *theme***
 :   Opens the [Theme library](#theme-library) as a page of the editor. Default: **Default theme** (inside a shelf of shelves, **Same as *shelf***).
+
+**Tile image: *image***
+:   Only for a shelf inside a shelf of shelves: what its tile shows. **Choose image…** picks a picture; **Covers** (the default) shows its books' covers.
 
 **Modules: *N* on this shelf** (or **Add to this shelf…**)
 :   With none yet, opens the module library as a page; picking a module closes the editor and opens the shelf in the [layout editor](#layout-editor) with the new module selected. With some, a covers shelf opens the layout editor, and a spines shelf a **Modules** page listing them (tap one for its menu) with **Add module…**. Only on the shelf on screen. Greyed with the reason on a List shelf (**Not in List view**) or with **Settings > Modules > On the shelf** off (**Off in Settings**). See [On a shelf, among your books](../customise/micro-modules.md#on-a-shelf-among-your-books).
@@ -900,34 +942,42 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 
 !shot:side shelf-style-spines | View mode: Spines
 
+**Rows** (Spines)
+:   1 to 6, or Auto. Default: Auto.
+
 **Face out: *summary*** (Spines)
 :   Opens the **Face out** page: which books stand face out. Tick any of **Unread**, **Reading**, **On hold**, **Finished** (under **Reading status**); **First in series**, **First unread in series**, **Unread standalone** (under **Series**); **Favorites**, **Recently added** (with **How many of the newest**: 1, 3, 5, 10 or 20; default 5) and **In a collection** (which asks for the collection) under **Other**. Under **Whole shelf**: **All books** or **None**. **Random**, under **Other**, stands a random few face out: **How many at random** sets about how many (1 in 4, 8, 12 or 20; default 1 in 8), and **Pick other books** > **Shuffle** draws again, as does a gesture set to **Bookshelf: shuffle face-out books** (see [Gestures](gestures.md)). The same books stay face out from page to page, and after a restart, until you shuffle. A line at the top says what the page is for. Default: Favorites (Home ships with Favorites, Reading and the newest 5).
 
     !shot face-out-dialog | Face out
 
 **Arrange books** (Spines)
-:   Beside **Face out**, on the shelf on screen. Closes the editor and opens [Arrange](#arrange) on the first book on the page (tap another book on the shelf to pick it instead), to face out, turn spine out or lay flat one book at a time, whatever **Face out** says, or stand an ornament beside one. If nothing on the page can be arranged, it says so. Reads **Face out or lay flat**, or **Move, face out or lay flat** on a collection's shelf whose books can be moved. Once any book is set by hand it reads ***N* set by hand**, with a cross that puts them all back as the shelf's **Face out** has them, after asking. A shelf that isn't on screen shows the card only while it has books set by hand, to reset them. See [Arrange books](../use/shelf-styles.md#arrange-books).
+:   Beside **Face out**, on the shelf on screen. Closes the editor and opens [Arrange](#arrange) on the first book on the page, as a long-press on a book does. If nothing on the page can be arranged, it says so. Reads **Face out or lay flat**, or **Move, face out or lay flat** on a collection's shelf whose books can be moved. Once any book is set by hand it reads ***N* set by hand**, with a cross that puts them all back as the shelf's **Face out** has them, after asking. A shelf that isn't on screen shows the card only while it has books set by hand, to reset them. See [Arrange books](../use/shelf-styles.md#arrange-books).
 
-**Rows** (Spines)
-:   1 to 6, or Auto. Default: Auto.
+**Book looks: *summary*** (Spines)
+:   Opens a page for how the books are drawn:
 
-**Thickness** (Spines)
-:   60% to 200%, in steps of 10%. Default: 100%.
+    !shot:side book-looks | Book looks
 
-**Book sizes** (Spines)
-:   **Varied**: height from the cover's shape and thickness from the page count. **Equal height**: every book at one height, with its own cover shape and thickness, so a face-out is as wide as its cover. **Same**: every book, face-out ones too, at one size. Default: Varied.
+    **Thickness**
+    :   60% to 200%, in steps of 10%. Default: 100%.
 
-**Untidy shelf** (Spines)
-:   **Off**; **Spines**, where now and then a book leans on its neighbour; **Stacks**, where each book in a pile of flat books rests a little askew; or **Both**. A leaning book takes a little more room, so a row may hold fewer books. Default: Off.
+    **Book sizes**
+    :   **Varied**: height from the cover's shape and thickness from the page count. **Equal height**: every book at one height, with its own cover shape and thickness, so a face-out is as wide as its cover. **Same**: every book, face-out ones too, at one size. Default: Varied.
 
-**Book binding** (Spines)
-:   **Hardback**, the classic look, or **Paperback**, with thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. Default: Hardback.
+    **Untidy shelf**
+    :   **Off**; **Spines**, where now and then a book leans on its neighbour; **Stacks**, where each book in a pile of flat books rests a little askew; or **Both**. A leaning book takes a little more room, so a row may hold fewer books. Default: Off.
+
+    **Book binding**
+    :   **Hardback**, the classic look, or **Paperback**, with thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. Default: Hardback.
+
+    **Spine colors**
+    :   **Cover** (from each book's cover), **Rainbow**, **Ombre**, **Random** or **One color**. Ombre and One color add a **Color** row for the colour to use. Default: Cover.
+
+    **Author on spine**
+    :   **On** or **Off**. Default: On.
 
 **Series boxes** (Spines)
-:   **Off**, or each series in an open slipcase: **Cover** (the first cover on the front), **Plain** (the series name on a bare front) or **Spines** (the books spine-out, with the first cover printed across them). Default: Off.
-
-**Author on spine** (Spines)
-:   **On** or **Off**. Default: On.
+:   **Off**, or each series in an open slipcase: **Cover** (the first cover on the front), **Plain** (the series name on a bare front) or **Spines** (the books spine-out, with the first cover printed across them). **Lay flat** has no box: the books lie in stacks, side by side when one would be too tall, with the series' name and count on the shelf edge. Default: Off.
 
 **Ornaments** (Spines)
 :   **Pinned only**, **Rarely**, **Often** or **Always**: how many ornaments are dealt among the books. **Pinned only** deals none, but [pinned ornaments](../customise/ornaments.md#pin-one-in-place) still stand. Default: Often (Home ships with Always).
@@ -960,12 +1010,12 @@ On a grouped shelf, the first level is **Order the groups by** and cannot be rem
 
 ### The book menu
 
-**Long-press a book** (cover or spine) or **long-press the top panel**. It opens on the Edit tab. On a shelf of one collection a long-press on the shelf opens [Arrange](#arrange) instead. See [Opening and managing books](../use/book-menu.md).
+**Long-press a book** (cover or spine) or **long-press the top panel**. It opens on the Edit tab. On a Spines shelf, or a shelf of one collection, a long-press on the shelf opens [Arrange](#arrange) instead, with **Book details…** for this menu. See [Opening and managing books](../use/book-menu.md).
 
 !shot:side book-menu-edit | The book menu, Edit tab
 
 Description
-:   The blurb. If both the book and Hardcover have one, switch between **Embedded** and **Hardcover**.
+:   The blurb. If both the book and Hardcover have one, switch between **Embedded** and **Hardcover**. **Search online…** looks for one on Apple Books, Google Books and Open Library; what it finds shows as **Online**, with arrows to step through and **Use this** to keep one. See [Find a description online](../use/book-menu.md#find-a-description-online).
 
 **My review** / **Reviews**
 :   Your own review (**Write a review** or **Edit**), plus Hardcover reviews for linked books, with **Refresh** and, when Hardcover has spoiler reviews for the book, **Include spoilers**.
@@ -993,7 +1043,7 @@ Footer
 
 - **Shelf menu**: **Pin to the shelf menu** adds it as a shelf of its own, next to the one you are on.
 - **Books**: **Select *N***, **Add *N* more** or **Remove *N*** for [bulk selection](#bulk-selection), and **Extract page counts…** for just these books.
-- **Spines** (series only): **Book binding**, **Same as shelf**, **Hardback** or **Paperback**, for this series' books on every shelf. Default: Same as shelf.
+- **Spines** (a series box on a spines shelf): how this series looks on every shelf. **Book binding**: **Same as shelf**, **Hardback** or **Paperback**. **Box style**: **Same as shelf**, **Cover**, **Plain**, **Spines** or **Lay flat**. **Box colors…**: the box's background and the colour of its name. Default: Same as shelf.
 - **Image**: **Set folder image…** and **Clear folder image** for a folder; **Set *kind* image…** and **Clear *kind* image** for a series, author, genre or collection. Authors also get **Find author image online**.
 
 ### Bulk selection
@@ -1094,14 +1144,16 @@ The modules and their settings are listed on the [Modules](../customise/micro-mo
 
 ### Arrange
 
-**Long-press a book** on a shelf of one collection, or, on any Spines shelf, tap **Arrange books** in the shelf editor's [View mode](#view-mode). Titled **Arrange: *title***; the book is lifted on the shelf and the menu stays open. See [Arrange books](../use/shelf-styles.md#arrange-books) and [Collections](../organise/collections.md#arrange-the-books).
+**Long-press a book** on any Spines shelf, or on a shelf of one collection. (**Arrange books** in the shelf editor's [View mode](#view-mode) opens it on the first book on the page.) Titled **Arrange: *title***; the book is lifted on the shelf and the menu stays open. See [Arrange books](../use/shelf-styles.md#arrange-books) and [Collections](../organise/collections.md#arrange-the-books).
 
-- The strip: **This shelf uses the *name* collection.** on a collection's shelf; on any other, the sort that keeps its books in place, such as **Shelf sort: Title**. Then **Edit shelf** (the shelf editor) and **Edit** (the book menu).
+!shot:side arrange-spines | Arrange, on a Spines shelf
+
 - **Start**, **Page**, **Left**, **Right**, **Page**, **End**, on a collection's shelf: the very start of the shelf, first on the page before, one place either way, first on the next page, the very end.
-- **Face out**, on a spines shelf. Lit while the book faces out. Tap it to turn the book cover forward, or spine out if it faces out already, whatever the shelf's **Face out** says.
-- **Lay flat**, on a spines shelf. Lit while the book lies flat; tap it again to stand the book back up as the shelf's **Face out** has it. Books lying flat next to each other pile into one stack.
+- **Spine**, **Face out** or **Lay flat**, on a spines shelf: how this book stands, whatever the shelf's **Face out** says. Books lying flat next to each other pile into one stack.
+- **Size**: the **−** and **+** beside them, 70% to 130% in steps of 5. Tap the number for 100%.
 - **Remove from collection**, on a collection's shelf, at once.
 - **Add ornament…**, on a spines shelf with **Settings > Modules > On the shelf** on.
+- **Book details…** opens the [book menu](#the-book-menu), and **Edit *name* shelf…** the shelf editor.
 - Gestures: tap another book to pick it up instead; swipe elsewhere on the shelf to turn the page; tap an ornament for its own Arrange menu. On a collection's shelf, also swipe the book to move it a place, and long-press another book or an ornament to swap places. A tap anywhere else closes it.
 - When a collection's shelf can't be arranged, it says why, with **Sort by collection order** (sorted another way) or **Place by hand** (a collection KOReader sorts itself), and **Remove from collection**.
 

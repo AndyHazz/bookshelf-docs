@@ -119,6 +119,12 @@ The **+ Add shelf** tile also lists, under **Move a shelf here**, each shelf tha
 
 Once it's set up, the shelf of shelves' editor has **Add shelf tile: On** in place of Filters: tap it to hide the tile. Its shelves stand in the order you give them with **Shelf order…** in any of their editors.
 
+!shot:side tile-image | Tile image, in the editor of a shelf inside another
+
+A tile shows its shelf's covers. To give it a picture instead, open that shelf's editor, tap **Tile image** and **Choose image…**; **Covers** puts the covers back.
+
+Inside a shelf of shelves the row above the books becomes a breadcrumb, with the **magnifier** at its end to search from there.
+
 A shelf inside wears its parent's theme until you give it one of its own. Deleting a shelf of shelves deletes the shelves inside it. Copying one copies the shelves inside it too.
 
 !clip copy-move-shelf | Copy Home, then move the copy into Spooky, a shelf of shelves.

@@ -11,7 +11,7 @@ description: Link books to Hardcover for ratings, reviews, descriptions, genres 
 Bookshelf reaches Hardcover in either of two ways:
 
 - **A Hardcover sync plugin.** If you use the [Hardcover plugin for KOReader](https://github.com/Billiam/hardcoverapp.koplugin) or ShelfSync and are signed in there, Bookshelf uses that connection. Restart KOReader after installing one.
-- **An API key of its own.** No sync plugin needed. Get a key at [hardcover.app/account/api](https://hardcover.app/account/api), then tap **Bookshelf > Hardcover enrichment > Hardcover API key**.
+- **An API key of its own.** No sync plugin needed. Get a key at [hardcover.app/account/api](https://hardcover.app/account/api), then tap **Bookshelf > Online tools > Hardcover > Hardcover API key**.
 
 The **Hardcover API key** dialog says where the key in use comes from, and offers:
 
@@ -20,7 +20,7 @@ The **Hardcover API key** dialog says where the key in use comes from, and offer
 - **Check key** asks Hardcover whether it accepts the key.
 - **Remove Bookshelf's key**, once it has one.
 
-The first line of **Hardcover enrichment** says how you're connected, such as **Connected through Bookshelf (API key)**, or **Not connected to Hardcover**. The rows that need Hardcover are greyed out until you are. A sync plugin that signs in without an API key can link books and fetch ratings, but Hardcover doesn't show other readers' reviews to that kind of sign-in; add an API key to see them.
+The first line of **Online tools > Hardcover** says how you're connected, such as **Connected through Bookshelf (API key)**, or **Not connected to Hardcover**. The rows that need Hardcover are greyed out until you are. A sync plugin that signs in without an API key can link books and fetch ratings, but Hardcover doesn't show other readers' reviews to that kind of sign-in; add an API key to see them.
 
 If you stop using Hardcover, your books go back to their own details; nothing is lost.
 
@@ -39,7 +39,7 @@ Once a book is linked, **Use Hardcover's** has two switches for that book: **Cov
 
 ## Link everything
 
-**Bookshelf > Hardcover enrichment > Auto-link all books** links every unlinked book in one go:
+**Bookshelf > Online tools > Hardcover > Auto-link all books** links every unlinked book in one go:
 
 - **Exact match (ISBN / Hardcover id)** uses ISBNs and Hardcover IDs only. Fast, and sure.
 - **Best guess (title & author)** searches by title and author. Slower, and finds more.
@@ -48,7 +48,7 @@ It runs in the background while you carry on using your device, about one book e
 
 ## What you can use
 
-Under **Bookshelf > Hardcover enrichment**:
+Under **Bookshelf > Online tools > Hardcover**:
 
 | Setting | What it does |
 |---------|--------------|

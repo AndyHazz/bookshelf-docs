@@ -108,7 +108,7 @@ Under them, the controls. The shelf redraws behind the menu as you go:
 
 Ornaments are dealt afresh as you page through a shelf. To keep one exactly where it stands, long-press it and tap **Pin to a spot**. It stays at that spot among the books, page after page, while the other ornaments carry on being dealt around it.
 
-To put one beside a particular book instead, use [Arrange](../use/shelf-styles.md#arrange-books), from the shelf's **View mode** > **Arrange books**. It lifts a book on the page (tap another to lift that one), and **Add ornament…** pins a piece of your choice just after it, or after the whole pile if the book is laid flat in a stack. This works on any Spines shelf, including one set to **Pinned only**, though not inside a series or folder you've opened from it.
+To put one beside a particular book instead, long-press the book to [arrange it](../use/shelf-styles.md#arrange-books). **Add ornament…** pins a piece of your choice just after it, or after the whole pile if the book is laid flat in a stack. This works on any Spines shelf, including one set to **Pinned only**, though not inside a series or folder you've opened from it.
 
 Long-press a pinned ornament for a smaller menu, **Arrange: *name***:
 

@@ -6,6 +6,9 @@ description: Every menu option, every gesture, every token, troubleshooting and 
 
 <p class="lead">For when you know roughly what you want and need to find exactly where it is.</p>
 
+!!! tip "Read this guide on your e-reader"
+    **Bookshelf > Online tools > Bookshelf guide** downloads it, so you can look things up with no connection. See [Bookshelf guide](menus.md#bookshelf-guide).
+
 <div class="grid cards" markdown>
 
 -   **Every menu option**

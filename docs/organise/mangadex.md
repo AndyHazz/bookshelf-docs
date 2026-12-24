@@ -10,7 +10,7 @@ Bookshelf isn't affiliated with MangaDex and hosts nothing itself. Chapters are 
 
 ## Turn it on
 
-**Bookshelf > Settings > MangaDex > MangaDex shelves**. The first time, a short note explains where the manga comes from; tap **Turn on**. Bookshelf then offers to add a shelf of popular manga straight away.
+**Bookshelf > Online tools > MangaDex > MangaDex shelves**. The first time, a short note explains where the manga comes from; tap **Turn on**. Bookshelf then offers to add a shelf of popular manga straight away.
 
 <div class="walk" markdown>
 
@@ -80,7 +80,7 @@ Signing in adds shelves of the titles you follow and your reading lists, and mar
 2. Create a personal client (any name).
 3. Copy its client id, and its secret (**Get Secret**).
 
-Then **Bookshelf > Settings > MangaDex > Sign in…** asks for the client id, the secret, your username and your password. If MangaDex refuses the sign-in, Bookshelf says why: MangaDex didn't accept your details, or the reason MangaDex gave.
+Then **Bookshelf > Online tools > MangaDex > Sign in…** asks for the client id, the secret, your username and your password. If MangaDex refuses the sign-in, Bookshelf says why: MangaDex didn't accept your details, or the reason MangaDex gave.
 
 !!! tip "Typing all that on an e-reader is slow"
     From a computer, put it in a text file called `mangadex.txt` in Bookshelf's settings folder (`koreader/settings/bookshelf/`), one per line:
@@ -100,9 +100,9 @@ With **Sync reading to MangaDex** on (the default), a title you download is adde
 
 ## Settings
 
-**Bookshelf > Settings > MangaDex**:
+**Bookshelf > Online tools > MangaDex**:
 
-!shot:side mangadex-settings | Bookshelf > Settings > MangaDex
+!shot:side mangadex-settings | Bookshelf > Online tools > MangaDex
 
 **MangaDex shelves**
 :   Turns MangaDex on or off. Default: off.

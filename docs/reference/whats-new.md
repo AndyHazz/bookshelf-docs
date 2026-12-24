@@ -4,9 +4,47 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 6.9.0</span>
+<span class="tag">These pages describe Bookshelf 7.0.0</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 7.0.0
+
+**Spine colors**
+:   A Spines shelf's spines can be **Rainbow**, **Ombre**, **Random** or **One color** instead of taking their colour from the covers. It's on a new page, **View mode > Book looks**, with the other options for how books are drawn. [More](../use/shelf-styles.md#book-looks)
+
+**A long-press arranges**
+:   Long-press a book on any Spines shelf for **Arrange**: spine, face out or flat, and a new **Size**, 70% to 130%. **Book details…** there opens the book menu. [More](../use/shelf-styles.md#arrange-books)
+
+**Series laid flat**
+:   **Series boxes > Lay flat** piles each series' books in loose stacks under its name. [More](../organise/groups.md#series-boxes)
+
+**Theme packs from your phone or computer**
+:   **Online tools > Browse and install theme packs…** shows an address and a QR code. Open it on a phone or computer on the same Wi-Fi to send a pack to your device. [More](../customise/packs.md#from-a-phone-or-computer)
+
+**This guide on your device**
+:   **Online tools > Bookshelf guide** downloads it to read with no connection. [More](menus.md#bookshelf-guide)
+
+**Find a description online**
+:   A book's **Description** tab has **Search online…**, asking Apple Books, Google Books and Open Library. [More](../use/book-menu.md#find-a-description-online)
+
+**Online tools**
+:   Hardcover, MangaDex, author photos and theme packs are together in **Bookshelf > Online tools**, with a choice of which sites cover and description searches ask. [More](menus.md#online-tools)
+
+**Nested series**
+:   Series named the way Calibre nests them gather under the parent series. **Settings > Library & search > Nested series**. [More](../organise/groups.md#series-within-a-series)
+
+**A picture for a sub-shelf**
+:   A shelf inside a shelf of shelves can show a picture on its tile: **Tile image** in its editor. [More](../organise/shelves.md#shelves-inside-shelves)
+
+**Series numbers on face-out books**
+:   **Show series # > Show on books facing out**. [More](../organise/groups.md#series)
+
+**Unread books token**
+:   `%books_unread` shows how many books in your library you haven't opened. [More](tokens.md)
+
+**Keys everywhere**
+:   Without a touch screen, the arrow keys now reach everything in Bookshelf's menus, and page-turn buttons turn the pages of a picker or menu. [More](gestures.md#keys-and-d-pad)
 
 ## 6.9.0
 
@@ -37,7 +75,7 @@ Full release notes for every version are on [GitHub Releases](https://github.com
 :   A series box on a Spines shelf fades once every book in it is read, with **Fade finished books > Show on spine shelves**. [More](../organise/groups.md#series-boxes)
 
 **MangaDex volumes keep their cover**
-:   **Settings > MangaDex > Cover in the downloaded file** puts a downloaded volume's cover in the file as its first page, so it stays after Reset book data and shows in other apps. [More](../organise/mangadex.md)
+:   **Online tools > MangaDex > Cover in the downloaded file** puts a downloaded volume's cover in the file as its first page, so it stays after Reset book data and shows in other apps. [More](../organise/mangadex.md)
 
 ## 6.7.0
 
@@ -108,7 +146,7 @@ Full release notes for every version are on [GitHub Releases](https://github.com
 :   **Source > Your own collection** makes a shelf from a KOReader collection, or a book's **Add to a shelf** starts one. Long-press a book on it to arrange: swipe it a place at a time, long-press another book to swap them, and stand ornaments among the books. [More](../organise/collections.md#a-shelf-you-arrange-yourself)
 
 **Hardcover with or without a sync plugin**
-:   Give Bookshelf a Hardcover API key in **Hardcover enrichment > Hardcover API key** and it reaches Hardcover itself; a sync plugin's key works too. The menu's first line says how you're connected. [More](../organise/hardcover.md#connect)
+:   Give Bookshelf a Hardcover API key in **Online tools > Hardcover > Hardcover API key** and it reaches Hardcover itself; a sync plugin's key works too. The menu's first line says how you're connected. [More](../organise/hardcover.md#connect)
 
 **Auto-link in the background**
 :   **Auto-link all books** runs while you use your device, with progress in the status line. It pauses while a book is open. [More](../organise/hardcover.md#link-everything)
@@ -308,7 +346,7 @@ Full release notes for every version are on [GitHub Releases](https://github.com
 :   **Cover display > Favorite icon or star rating > Stars (rating)** puts your rating in the corner of every rated book. [More](menus.md#cover-display)
 
 **Hardcover ratings as a stand-in**
-:   **Hardcover enrichment > Use Hardcover rating if no user rating** fills in books you haven't rated, on covers, in the Rating sort and on the Ratings shelf. [More](../organise/hardcover.md#what-you-can-use)
+:   **Online tools > Hardcover > Use Hardcover rating if no user rating** fills in books you haven't rated, on covers, in the Rating sort and on the Ratings shelf. [More](../organise/hardcover.md#what-you-can-use)
 
 **Refresh the library from a gesture**
 :   **Bookshelf: refresh the library** is a Gesture manager action, for any gesture or a quick menu. [More](gestures.md#gesture-manager-actions)

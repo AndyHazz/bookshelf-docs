@@ -40,6 +40,7 @@ Everything is in the **Bookshelf** tab of KOReader's top menu, which only exists
 - **Adjust shelf/top panel size…**: columns and rows.
 - **Edit shelf menu…**: show, hide, reorder and add shelves, and choose how the shelf menu looks.
 - **Theme**: wallpaper, plank, ornaments and colours.
+- **Online tools**: Hardcover, MangaDex, theme packs, and this guide to read on your device.
 - **Settings**: everything else, from the top panel's content to gestures.
 - **Updates** and **About**.
 

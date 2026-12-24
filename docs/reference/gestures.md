@@ -23,7 +23,7 @@ Most of Bookshelf's own gestures can be switched off one by one under **Bookshel
 | Tap a stack, folder or series box | Opens it | Always on |
 | Tap a catalogue book you have already selected | Opens the download view | Always on |
 | Double-tap a book | Opens it straight away (needs KOReader's double tap turned on) | **Double-tap a book to open it** |
-| Long-press a book or spine | The [book menu](../use/book-menu.md), on its Edit tab | **Long-press a book for its details** |
+| Long-press a book | On a Spines shelf, or a [shelf you arrange yourself](../organise/collections.md#arrange-the-books): [Arrange](../use/shelf-styles.md#arrange-books), with **Book details…** for the book menu. Elsewhere: the [book menu](../use/book-menu.md), on its Edit tab. | **Long-press a book to arrange it or see its details** |
 | Long-press a stack, folder or series box | Its menu: pin it as a shelf, select its books, set its image and more | **Long-press a series, author or folder for its menu** |
 | Swipe left | Next page. On the last page, goes back up a level or on to the next shelf. Also behind Bookshelf's menus and slider pages. | Always on |
 | Swipe right | Previous page, back up a level, or the previous shelf. Also behind Bookshelf's menus and slider pages. | Always on |
@@ -145,10 +145,12 @@ On devices without a touch screen, or with a keyboard, everything on the shelf c
 | Arrow keys | Move the cursor. Focus moves between the shelf menu, the top panel, the shelf and the footer as you reach the edge of each. |
 | Press (centre) | Acts on what has focus: opens a book, switches shelf, presses a footer button |
 | ScreenKB + Press, Shift + Press or Sym + AA | The same as a long-press: the book menu on a book or the top panel, the shelf editor on a shelf, the group menu on a stack |
-| Page forward / back | Turn the shelf's page, wherever the cursor is |
+| Page forward / back | Turn the shelf's page, wherever the cursor is. In a picker or a menu with pages, turn its pages; while arranging, the shelf's. |
 | Back | Go back up one level out of a folder or stack. On the base shelf it brings up KOReader's "Exit KOReader?" prompt, or does nothing if KOReader's **Back in file browser** is set to **Go to parent folder**. |
 
-Bookshelf's own menus and pages take the keys too. The first key shows a ring round a button, the arrows move it to the nearest button that way, Press taps it, and Back goes back a page.
+Bookshelf's own menus and pages take the keys too. The first key shows the cursor (a ring round a button, or a black line round a card), the arrows move it to the nearest button that way, Press taps it, and Back goes back a page.
+
+In the [guide on your device](menus.md#bookshelf-guide), Down and Up go from link to link and on through the text, Press follows a link, and the page buttons go on to the next page of the guide.
 
 Bookshelf leaves the Menu key alone; it still opens KOReader's menu on devices that have one. In the top panel the cover is the only focus stop, so use the long-press keys to reach the rating, description and tags.
 

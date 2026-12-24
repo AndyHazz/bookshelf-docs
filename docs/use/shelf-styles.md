@@ -109,7 +109,7 @@ Books stand edge-on on a plank, like a real bookcase, so lots fit at once. Some 
 
 - **Width** from the page count, so a doorstop is fatter than a novella. Until a book has a page count it gets an average width: see [Page counts](../organise/page-counts.md).
 - **Height** from the cover's shape.
-- **Colour** from the cover art, darkened so the title stays readable.
+- **Colour** from the cover art, darkened so the title stays readable, or [colours you choose](#book-looks).
 
 <img class="shelfrow" src="../../assets/ui/shelf-row-1-light.webp#only-light" alt="A row of book spines on an oak plank, with a potted cactus at the end"><img class="shelfrow" src="../../assets/ui/shelf-row-1-dark.webp#only-dark" alt="A row of book spines on an oak plank, with a potted cactus at the end">
 
@@ -119,15 +119,11 @@ Tap a spine and the book lifts off the shelf into the top panel. Tap it again to
 
 | Setting | What it does |
 |---------|--------------|
+| **Rows** | How many shelves fit on the screen. **Auto** fits the space. |
 | **Face out** | Which books turn to show their cover, by rule. See [below](#face-out). |
 | **Arrange books** | Beside **Face out**: set books one at a time on the shelf you're on. See [below](#arrange-books). |
-| **Rows** | How many shelves fit on the screen. **Auto** fits the space. |
-| **Thickness** | Fatter or thinner spines across the board, 60% to 200% (100% to begin with). |
-| **Book sizes** | **Varied** takes each book's height from its cover and thickness from its page count. **Equal height** stands every book at one height, keeping its own width and thickness, so a landscape book facing out shows its whole cover. **Same** stands every book at one size. |
-| **Untidy shelf** | **Spines** leans a book on its neighbour now and then, **Stacks** sets each book in a flat pile a little askew, **Both** does both. Off to begin with. |
-| **Book binding** | **Hardback** or **Paperback**: thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. |
-| **Series boxes** | Stands each series as an open slipcase holding its books, with a read count: **Cover** puts the first cover on the front, **Plain** just the series name, **Spines** the books spine-out with the first cover across them. Tap one to open the series. |
-| **Author on spine** | **On** prints the author under the title. |
+| **Book looks** | A page for how the books themselves are drawn: their colours, sizes, binding and more. See [below](#book-looks). |
+| **Series boxes** | **Cover**, **Plain** and **Spines** stand each series in an open slipcase; **Lay flat** piles its books in stacks under its name. See [Series boxes](../organise/groups.md#series-boxes). |
 | **Ornaments** | How often [ornaments](../customise/ornaments.md) stand in the gaps: **Pinned only** (just the ones [pinned to the shelf](../customise/ornaments.md#pin-one-in-place)), **Rarely**, **Often** or **Always**. |
 
 The plank and ornaments come from the shelf's [theme](../customise/themes.md), and [theme packs](../customise/packs.md) bring more.
@@ -156,23 +152,59 @@ The **Face out** card on View mode says what's chosen: **Favorites + 2 more**, s
 
 </div>
 
+### Book looks
+
+!shot:side book-looks | View mode > Book looks
+
+| Setting | What it does |
+|---------|--------------|
+| **Thickness** | Fatter or thinner spines across the board, 60% to 200% (100% to begin with). |
+| **Book sizes** | **Varied** takes each book's height from its cover and thickness from its page count. **Equal height** stands every book at one height, keeping its own width and thickness, so a landscape book facing out shows its whole cover. **Same** stands every book at one size. |
+| **Untidy shelf** | **Spines** leans a book on its neighbour now and then, **Stacks** sets each book in a flat pile a little askew, **Both** does both. Off to begin with. |
+| **Book binding** | **Hardback** or **Paperback**: thin flush covers, softer shading and lighter page edges. A series can have its own from its long-press menu. |
+| **Spine colors** | Where the spines get their colour (below). |
+| **Author on spine** | **On** prints the author under the title. |
+
+**Spine colors** has five choices:
+
+- **Cover**: from each book's own cover, as to begin with.
+- **Rainbow**: a spectrum along each row.
+- **Ombre**: one colour, from light to dark along each row. Pick it with **Color**, underneath.
+- **Random**: a colour of its own for each book, the same one wherever the book stands.
+- **One color**: every spine the same. Pick it with **Color**, underneath.
+
+Every colour is kept dark enough for the title to read. On a black and white screen, Ombre and One color offer greys.
+
+<div class="shots" markdown>
+
+!shot spine-colors-rainbow | Rainbow
+
+!shot spine-colors-ombre | Ombre
+
+!shot spine-colors-random | Random
+
+</div>
+
 ### Arrange books
 
 <div class="walk flip" markdown>
 
-!clip arrange-books | Arrange books: face out or lay flat one book at a time
+!clip arrange-books | Arrange: face a book out, lay one flat, change a size
 
 <div markdown>
 
-**Arrange books** sets the look of one book at a time, on the shelf you're on. Tap the shelf's tab to open its editor, then **View mode > Arrange books**. The editor closes and **Arrange: *title*** opens on the shelf, on the first book on the page. Tap any book on the shelf to pick it instead.
+**Long-press a book** on a Spines shelf and **Arrange: *title*** opens, with the book lifted. It sets the look of one book at a time. Tap any other book on the shelf to pick that one instead.
 
-- **Face out** turns the book cover forward, or spine out if it already faces out, whatever the shelf's **Face out** says: even a favourite can stand spine out.
-- **Lay flat** lays it on its side. Lay its neighbours flat too and they [pile into a stack](../organise/collections.md#books-lying-flat). Tap **Lay flat** again to stand it back up.
+- **Spine**, **Face out** or **Lay flat** is how this book stands, whatever the shelf's **Face out** says: even a favourite can stand spine out. Lay its neighbours flat too and they [pile into a stack](../organise/collections.md#books-lying-flat).
+- **−** and **+** beside them set its **size**, 70% to 130%, so one book can stand taller or shorter than the rest. Tap the number to go back to 100%.
 - **Add ornament…** stands an ornament beside the book, pinned there. Tap the ornament to move it; see [Pin one in place](../customise/ornaments.md#pin-one-in-place).
+- **Book details…** opens the [book menu](book-menu.md), and **Edit *name* shelf…** the shelf's editor.
 
-The strip at the top names the shelf's sort (**Shelf sort: Title**, say): the books keep that order, so Arrange doesn't move them. On a collection's shelf it names the collection instead, and in the collection's own order Arrange moves books as well: see [Arrange the books](../organise/collections.md#arrange-the-books).
+Swipe the shelf to turn its page while Arrange stays open. A tap on empty shelf closes it.
 
-The **Arrange books** card reads **Face out or lay flat** (**Move, face out or lay flat** on a collection's shelf) until you set a book, then counts them: **3 set by hand**, say. Its cross puts every one back to the shelf's **Face out**, after asking.
+A shelf's sort decides the order, so Arrange doesn't move the books, except on a collection's shelf in the collection's own order: see [Arrange the books](../organise/collections.md#arrange-the-books).
+
+**View mode > Arrange books** opens the same menu on the first book on the page. Its card reads **Face out or lay flat** (**Move, face out or lay flat** on a collection's shelf) until you set a book, then counts them: **3 set by hand**, say. Its cross puts every one back to the shelf's **Face out**, after asking.
 
 Show the shelf as **Covers** and it keeps the same order. The looks you set show only on Spines, and they're still there when you switch back.
 

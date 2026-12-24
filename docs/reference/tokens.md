@@ -144,7 +144,7 @@ In the top panel and status line, `[font=NAME]` sets the font for the whole sect
 ### Where each token has a value
 
 - **Device and time tokens** (battery, light, Wi-Fi, clock) only have values in the status line and the top panel. In List view lines and cover captions they are empty.
-- **Library-wide counts** (`%books_read`, `%books_started`, `%pages_today`, `%time_today`, `%total_read_time`) are the same for every book, so they suit the status line and the top panel.
+- **Library-wide counts** (`%books_read`, `%books_unread`, `%books_started`, `%pages_today`, `%time_today`, `%total_read_time`) are the same for every book, so they suit the status line and the top panel.
 - **Statistics tokens** need KOReader's Reading statistics plugin, and are empty for a book with no reading time recorded yet.
 - **Page counts** for EPUB and other reflowable books appear once the book has been opened or counted with **Extract page counts…**. See [Page counts](../organise/page-counts.md).
 
@@ -219,6 +219,7 @@ Names follow **Settings > Library & search > Author name formatting**.
 | `%pages_per_day` | Pages per day (statistics) | *12* |
 | `%speed` | Pages per hour (statistics) | *42* |
 | `%books_read` | Books in your whole library marked Finished | *13* |
+| `%books_unread` | Books in your whole library you haven't opened | *186* |
 | `%books_finished` | The same count, under the name Bookends uses | *13* |
 | `%books_started` | Books with any reading time recorded (statistics) | *40* |
 

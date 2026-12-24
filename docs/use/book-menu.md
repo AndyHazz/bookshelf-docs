@@ -27,7 +27,7 @@ When you're done reading, go back to KOReader's file browser in the usual way (t
 
 <div markdown>
 
-**Long-press any book**, on the shelf or in the top panel, for its menu. It opens on the **Edit** tab. (On a [shelf you arrange yourself](../organise/collections.md#arrange-the-books), a long-press on the shelf opens **Arrange** instead, with **Edit** to reach this menu.) Across the top are the cover, title and author. Along the bottom: **Open**, two buttons for text size, and **Close**.
+**Long-press any book**, on the shelf or in the top panel, for its menu. It opens on the **Edit** tab. (On a Spines shelf, or a [shelf you arrange yourself](../organise/collections.md#arrange-the-books), a long-press on the shelf opens [Arrange](shelf-styles.md#arrange-books) instead: tap **Book details…** there, or long-press the book in the top panel.) Across the top are the cover, title and author. Along the bottom: **Open**, two buttons for text size, and **Close**.
 
 The tabs:
 
@@ -42,7 +42,7 @@ The tabs:
 </div>
 
 Description
-:   The blurb.
+:   The blurb. **Search online…** looks for another, or for one when the book has none: see [below](#find-a-description-online).
 
 My review
 :   Your own review of the book, the same one KOReader's book status page keeps. With [Hardcover](../organise/hardcover.md) linked, this tab is **Reviews**, with **My review** and **Hardcover** to switch between. Hardcover's reviews load when you tap **Refresh**, and leave out spoilers unless you tick **Include spoilers** (it's offered only when there are some, and starts unticked each time).
@@ -66,6 +66,16 @@ Cover
 !clip highlights | The Highlights tab, and one highlight in full.
 
 </div>
+
+### Find a description online
+
+!shot:side description-online | A description found online
+
+On the **Description** tab, tap **Search online…**. Bookshelf asks Apple Books, Google Books and Open Library, by ISBN when the book has one, then by title and author, and shows what they have as **Online** beside the book's own. **‹** and **›** step through them, each with where it came from.
+
+**Use this** saves the one on screen as the book's description in KOReader's own book information, so it shows everywhere. If you've set a description there already, it asks before replacing it. Close the menu without tapping it and nothing changes.
+
+Choose which sites it asks under **Bookshelf > Online tools > Description search sources**, and for covers under **Cover search sources**. With every one off, **Search online…** is greyed out.
 
 ### The Edit tab
 
@@ -115,7 +125,7 @@ Other plugins that add entries to KOReader's file menu, like **Open Incognito**,
 - **Pin to the shelf menu**: make it a shelf of its own, next to this one. The quickest way to make a shelf.
 - **Select *N***: select all its books, for the batch actions below (**Add *N* more** or **Remove *N*** once some are selected).
 - **Extract page counts…** for just these books.
-- **Book binding**, for a series on a spines shelf: **Same as shelf**, **Hardback** or **Paperback**, for that series on every shelf. **Same as shelf** uses the shelf's own **Book binding**.
+- **Book binding**, **Box style** and **Box colors…**, for a series box on a spines shelf: how that series looks on every shelf. **Same as shelf** follows the shelf. See [Series boxes](../organise/groups.md#series-boxes).
 - **Set … image…**: give it a picture of your own, shown in place of its covers. See [Folders](../organise/folders.md).
 - **Find author image online**, for an author.
 - **Move…**, **Rename…** and **Delete…**, for a real folder: buttons beside its book count. Moving or renaming takes every book's progress and covers with it. **Delete…** asks first, then removes the folder and everything in it.
