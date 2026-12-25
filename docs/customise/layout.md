@@ -52,6 +52,7 @@ List and spine shelves have their own row counts, in each shelf's **View mode**.
 | **Show series #** | The **#3** badge: **Always**, **Within series folder** or **Never**. |
 | **Favorite icon or star rating** | A **Heart** or **Star** on favourites, or **Stars (rating)**: your star rating on every rated book. |
 | **Stack count badge** | How many books a stack holds. |
+| **Show count on series boxes** | The "2/8" on a series box on a Spines shelf, and the number after the name of a series laid flat. |
 | **Cover opening effect** | The cover flexes open as a book launches. |
 
 Each mark, from **Progress bars** to **Favorite icon or star rating**, has two switches at the top of its submenu: **Show on covers** (the cover grid, and anywhere else a cover is drawn) and **Show on spine shelves** (a face-out cover there, and the small mark on a spine). **Progress bars**, **Reading bookmarks** and **Fade finished books** have nothing else to choose, so their rows say where they show: **Covers and spine shelves**, **Covers only**, **Spine shelves only** or **Off**. On spine shelves, progress bars and the page badge start off and the series number on; the rest follow covers until you change them.

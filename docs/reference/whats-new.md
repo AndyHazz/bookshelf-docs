@@ -34,6 +34,9 @@ Full release notes for every version are on [GitHub Releases](https://github.com
 **Nested series**
 :   Series named the way Calibre nests them gather under the parent series. **Settings > Library & search > Nested series**. [More](../organise/groups.md#series-within-a-series)
 
+**Series boxes without a count**
+:   **Settings > Cover display > Show count on series boxes** hides the "2/8" on each box. [More](../organise/groups.md#series-boxes)
+
 **A picture for a sub-shelf**
 :   A shelf inside a shelf of shelves can show a picture on its tile: **Tile image** in its editor. [More](../organise/shelves.md#shelves-inside-shelves)
 

@@ -32,6 +32,8 @@ Once you've finished every book in a box (its count reads 8 / 8, say), it fades 
 
 !shot series-boxes | Series boxes on a spines shelf, with read counts
 
+To hide the counts, turn off **Bookshelf > Settings > Cover display > Show count on series boxes**. That covers the number after a laid-flat series' name too.
+
 On a Covers or List shelf, **View mode > Series boxes** is **On** or **Off**: each series gets one tile, on a shelf of books and inside an author or other group.
 
 A series with only one book on the shelf stays an ordinary book.

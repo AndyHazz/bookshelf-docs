@@ -568,6 +568,9 @@ Each cover mark (from Progress bars down to Favorite icon or star rating) opens 
 **Stack count format: *choice***
 :   **Total**, or **Finished / Total**. Default: Total.
 
+**Show count on series boxes**
+:   How many of a series you've finished, like "2/8", on its box on a Spines shelf, and how many books a series laid flat holds, after its name. Default: on.
+
 **Cover opening effect**
 :   A short cover animation when you open a book. Default: on.
 
