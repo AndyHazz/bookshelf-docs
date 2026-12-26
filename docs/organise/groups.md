@@ -44,6 +44,8 @@ A series can keep its own look on every shelf: **long-press its box** and choose
 
 Some worlds span several series: Robin Hobb's Realm of the Elderlings holds the Farseer, Liveship Traders and Tawny Man trilogies, among others. Name each one after the world, a dot, then its own name, such as "Realm of the Elderlings.Farseer", the way [Calibre names sub-groups](https://manual.calibre-ebook.com/sub_groups.html), and turn on **Bookshelf > Settings > Library & search > Nested series**.
 
+It has to be a dot, with no space after it. A colon is just part of the name, so "Discworld: Witches" and "Discworld: Unseen University" stay separate; rename them to "Discworld.Witches" and "Discworld.Unseen University" in Calibre and send the books to your device again.
+
 The **Series** shelf then shows one "Realm of the Elderlings" stack. Open it and each series inside is a box of its own, named "Farseer" and so on, on Covers, List and spines shelves alike. Tap a box for its books in order.
 
 A world needs at least two series inside it to be gathered; a name with a single dotted part stays as it is. Names that only look dotted, like "Mr. Monk" or "Book 1.5", are never split.
