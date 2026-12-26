@@ -727,7 +727,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
 :   Leaves series and genres with only one book out of those stacks. Default: off.
 
 **Nested series**
-:   Gathers series named like "Realm of the Elderlings.Farseer" under the name before the dot, with a box for each series inside. See [Series within a series](../organise/groups.md#series-within-a-series). Default: off.
+:   Gathers series that share the first part of their name, with a box for each series inside. **Split at a dot** is for names like "Realm of the Elderlings.Farseer"; **Split at a dot or colon** takes "Discworld: Witches" too. See [Series within a series](../organise/groups.md#series-within-a-series). Default: off.
 
 **Image library: *folder***
 :   Where custom images for folders, series, authors and so on are kept. Default: `.bookshelf-images` in your home folder.

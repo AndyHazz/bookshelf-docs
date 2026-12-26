@@ -4,9 +4,14 @@ description: What's new in recent versions of Bookshelf, with links to where eac
 
 # What's new
 
-<span class="tag">These pages describe Bookshelf 7.0.0</span>
+<span class="tag">These pages describe Bookshelf 7.0.1</span>
 
 Full release notes for every version are on [GitHub Releases](https://github.com/AndyHazz/bookshelf.koplugin/releases), and in the app under **Bookshelf > Updates > View changelog**.
+
+## 7.0.1
+
+**Nested series with a colon**
+:   Series named like "Discworld: Witches" can gather under Discworld without renaming them: set **Settings > Library & search > Nested series** to **Split at a dot or colon**. [More](../organise/groups.md#series-within-a-series)
 
 ## 7.0.0
 
