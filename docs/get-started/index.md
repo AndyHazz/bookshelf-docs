@@ -28,7 +28,7 @@ description: From nothing to a shelf of your own books in four short steps.
 
     ---
 
-    Bookshelf shows the books in KOReader's home folder. Usually there's nothing to do.
+    Set KOReader's home folder to the one your books are in, so other files stay off your shelf.
 
     [:octicons-arrow-right-24: Your home folder](home-folder.md)
 

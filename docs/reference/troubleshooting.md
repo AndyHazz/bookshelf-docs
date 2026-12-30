@@ -21,6 +21,11 @@ description: Fixes for the common problems - Bookshelf not showing, an empty she
 
     If one shelf is empty but others aren't, check that shelf's **Filters**: long-press its tab. **Clear all filters** starts again.
 
+??? failure "README, LICENSE and other text files show up as books"
+    Your home folder is probably the top of the device, so Bookshelf finds text files that belong to other apps. Set it to the folder your books are in: see [Your home folder](../get-started/home-folder.md#text-files).
+
+    To hide them from one shelf only, long-press its tab, then **Filters > Format**, and tick only the formats your books use.
+
 ??? failure "New books don't appear"
     Bookshelf notices new books on its own while the shelf is open. To check straight away, **swipe down** on the shelf. Books added outside your home folder won't appear.
 
