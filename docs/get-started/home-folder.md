@@ -1,83 +1,57 @@
 ---
-description: Set KOReader's home folder to the one with your books in it, and stray text files stay off your shelf. How to check it and change it.
+description: Make a folder just for the books you read in KOReader, and set it as KOReader's home folder. Three steps, and no stray text files on your shelf.
 ---
 
 # Your home folder
 
-Bookshelf doesn't keep a separate library. It shows the books in KOReader's **home folder**, and everything in the folders inside it.
-
-**It's best set to a folder with only your books in it.** It takes a minute, and it's worth doing before anything else.
-
-## Random text files among your books? { #text-files }
-
-If your shelf is full of things called README, LICENSE, CHANGELOG or OFL, your home folder is probably the top of the device, so Bookshelf is looking through everything on it.
-
-!shot stray-text-files | Home folder at the top of the drive: other apps' text files sit among the books
-
-They're real files, left there by other apps, plugins, fonts and jailbreak tools. KOReader can open text files, web pages and PDFs as books, so Bookshelf shows them like any other book. There's no need to delete them, and some may be needed where they are. [Set your home folder](#set-it) to the folder your books are in, and they go from the shelf.
-
-You may not have chosen the top of the device yourself. It's where Bookshelf looks if you've never set a home folder:
-
-| Device | Where Bookshelf looks until you set one |
-|--------|-----------------------|
-| Kindle | the whole USB drive (`/mnt/us`) |
-| Kobo | the whole USB drive (`/mnt/onboard`) |
-| PocketBook | the whole USB drive (`/mnt/ext1`) |
-| Android | your device's main storage |
-
-## Keep your books in one folder
-
-Any folder will do, as long as it isn't the top of the device. On a Kindle, `documents` is the usual place; elsewhere, make one called `Books`.
-
-If your books are loose at the top of the drive, move them into a folder first:
-
-- **On the device**, [select them on the shelf](../use/book-menu.md#many-books-at-once) and use **Move to folder…**, or move them in KOReader's file browser. Your progress and highlights go with them.
-- **From a computer**, move the `.sdr` folder beside each book along with it. That's where KOReader normally keeps your progress and highlights.
-
-!!! tip "Still a stray file or two?"
-    A Kindle keeps its own `My Clippings.txt` in `documents`. To avoid it, put your books in a folder inside `documents` and set that one instead. Or filter it out: long-press the shelf's tab, then **Filters > Format**, and tick only the formats your books use. A filter applies to that one shelf.
-
-Setting a home folder also lets you download from online catalogues: an [OPDS catalogue](../organise/opds.md) needs one that you've set yourself.
-
-## How to set it { #set-it }
+Bookshelf shows every book in KOReader's **home folder**, and in the folders inside it. Make a folder just for the books you read in KOReader, and set that as your home folder.
 
 <div class="walk" markdown>
 
 <div markdown>
 
-### From an empty shelf
+### 1. Make a folder
 
-When a Home shelf finds no books, it says **No books here yet** and offers a **Set home folder** button. Tap it, pick the folder that holds your books, and they appear.
+Connect your device to a computer and make a new folder at the top of its drive. Call it `Books`, or anything you like.
 
-!shot empty-shelf-home-folder | An empty Home shelf
+### 2. Put your books in it
 
-### From KOReader's file browser
+Copy in the books you want to read in KOReader. Folders inside it are fine, such as `Books/Fantasy/Terry Pratchett`.
 
-1. Close the shelf: tap the top of the screen and choose **Bookshelf > Close Bookshelf**.
-2. In the file browser, go to the folder that holds your books.
-3. Long-press the folder and choose **Set as HOME folder**.
-4. Open your shelf again with **Bookshelf > Open Bookshelf**.
+If you've already been reading a book in KOReader, there's a folder ending in `.sdr` beside it. Copy that too: it holds your progress and highlights.
 
-!shot fb-set-home-folder | Long-press a folder in the file browser
+### 3. Set it as your home folder
 
-The same setting is in the file browser's menu too, under the first tab (the filing cabinet): **Settings > Home folder settings > Set home folder**.
+Unplug the device and open KOReader. If your shelf is showing, tap the top of the screen and choose **Bookshelf > Close Bookshelf** to get to KOReader's file browser. Then:
+
+1. Find your new folder. If you can't see it, tap **⬆ ../** to go up a level.
+2. Long-press it, choose **Set as HOME folder**, then **Set as HOME**.
+3. Tap the top of the screen and choose **Bookshelf > Open Bookshelf**.
+4. **Swipe down** on the shelf to refresh it. Now it shows just your books.
+
+!shot fb-set-home-folder | Long-press your folder in the file browser
 
 </div>
 
-!clip home-folder | Setting KOReader's home folder, then back to the shelf.
+!clip home-folder | Setting the home folder, then back to a shelf of just your books.
 
 </div>
 
-!!! note "Books bought from Amazon or Kobo"
-    Books from the Kindle or Kobo store are kept by the device's own library, not as ordinary files, and KOReader can't open most of them by itself. Bookshelf can show them on a shelf of their own with the help of another plugin: see [Calibre, Kindle and Kobo libraries](../organise/other-libraries.md). Books you add yourself (EPUB, PDF, MOBI, CBZ and so on, copied over USB or downloaded) appear straight away.
+## Random text files among your books? { #text-files }
 
-!!! tip "Folders inside folders"
-    Bookshelf looks inside every folder below the home folder, so `Books/Fantasy/Terry Pratchett/...` is fine. On the Home shelf, each folder shows as its own section or tile, and [grouped shelves](../organise/groups.md) like Series and Authors gather books from all of them.
+This is what you get without a folder of your own:
 
-## New books
+!shot stray-text-files | No home folder set: other apps' text files sit among the books
 
-Bookshelf notices new books on its own while it's open. To check straight away, **swipe down** on the shelf: a **Refreshing library** notice shows while it looks.
+Until you set a home folder, Bookshelf looks through the whole device. KOReader can open text files as books, so the README and LICENSE files that come with other apps, plugins and fonts turn up on your shelf. There's no need to delete them: follow the three steps above and they go from your shelf.
+
+## Adding more books
+
+Copy them into the same folder. Bookshelf notices new books on its own while it's open. To check straight away, **swipe down** on the shelf: a **Refreshing library** notice shows while it looks.
 
 If covers or titles look wrong for books you've just added, see [Troubleshooting](../reference/troubleshooting.md).
+
+!!! note "Books bought from Amazon or Kobo"
+    Books from the Kindle or Kobo store are kept by the device's own library, and KOReader can't open most of them by itself. Bookshelf can show them on a shelf of their own with the help of another plugin: see [Calibre, Kindle and Kobo libraries](../organise/other-libraries.md).
 
 [Next: open on startup :octicons-arrow-right-24:](startup.md){ .md-button .md-button--primary }

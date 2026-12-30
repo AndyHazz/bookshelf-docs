@@ -28,7 +28,7 @@ description: From nothing to a shelf of your own books in four short steps.
 
     ---
 
-    Set KOReader's home folder to the one your books are in, so other files stay off your shelf.
+    Make a folder just for your KOReader books, and set it as the home folder.
 
     [:octicons-arrow-right-24: Your home folder](home-folder.md)
 
