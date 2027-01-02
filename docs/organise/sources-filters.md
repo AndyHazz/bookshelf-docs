@@ -73,7 +73,7 @@ Tap the **Filters** card in the shelf editor. Each filter is a row, reading **An
 
 | Filter | Keeps |
 |--------|-------|
-| **Status** | **Unread**, **Reading**, **On hold**, **Finished** |
+| **Status** | **Unread**, **Reading**, **On hold**, **Finished** (and **Abandoned**, on a KOReader that has it) |
 | **Genre** | books with any of, all of, or none of the genres you pick |
 | **Language** | the languages you tick |
 | **Format** | the formats you tick |

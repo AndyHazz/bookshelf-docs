@@ -82,7 +82,7 @@ Choose which sites it asks under **Bookshelf > Online tools > Description search
 !shot:side book-menu-edit | The Edit tab
 
 **Reading status**
-:   **Unopened**, **Reading**, **On hold** or **Finished**. Unopened clears progress and drops the book from Recent, without touching highlights or bookmarks.
+:   **Unopened**, **Reading**, **On hold** or **Finished**. **Abandoned** joins them on a KOReader that has that status (nightly builds for now). Unopened clears progress and drops the book from Recent, without touching highlights or bookmarks.
 
 **Your rating**, **Hardcover** and **Publish date**
 :   Side by side under the reading status. **Your rating**: tap a star to rate. To clear it, tap your current rating again, or long-press the stars and confirm **Clear your rating?**. With Hardcover linked, its rating is next, the number in the heading; tap its stars for Hardcover's reviews.

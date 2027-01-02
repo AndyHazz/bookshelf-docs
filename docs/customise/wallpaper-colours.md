@@ -15,10 +15,10 @@ Both live in the Theme menu: open KOReader's menu, then **Theme** on the Bookshe
 **Theme > Wallpaper** holds:
 
 **Wallpaper**
-:   A picture behind the whole shelf. The browser shows each one large, in the shape of your screen and laid out as it will be, with tabs for **All**, **Yours** and each pack. In portrait the picture on screen is the one used: page through, and it changes behind the browser when you stop. In landscape, four to a page, tap one; the one in use is outlined. **No wallpaper** turns it off. One comes with Bookshelf: **Leafy wallpaper**.
+:   A picture behind the whole shelf. The browser shows six to a page (four in landscape), in the shape of your screen and laid out as they will be, with tabs for **All**, **Yours** and each pack. Tap one to use it; the one in use is outlined. **No wallpaper** turns it off. One comes with Bookshelf: **Leafy wallpaper**.
 
 **Scaling**
-:   At the foot of the browser, for a picture that isn't the shape of your screen: **Stretch** (the default) squeezes it to fit, **Crop to fill** covers the screen and trims the edges, **Fit to screen** shows all of it with **Color behind wallpaper** round it. Each tap shows the next. The same for both wallpapers; PNG and JPEG pictures only, others stretch.
+:   At the top of the browser, for a picture that isn't the shape of your screen: **Stretch** (the default) squeezes it to fit, **Crop to fill** covers the screen and trims the edges, **Fit to screen** shows all of it with **Color behind wallpaper** round it. Each tap shows the next. The same for both wallpapers; PNG and JPEG pictures only, others stretch.
 
 **Full screen wallpaper**
 :   A different picture for full screen shelves, or **Same as wallpaper**. Full screen is wall-to-wall books, where a busy picture can be too much.

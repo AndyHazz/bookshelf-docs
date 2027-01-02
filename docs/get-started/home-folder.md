@@ -26,8 +26,7 @@ Unplug the device and open KOReader. If your shelf is showing, tap the top of th
 
 1. Find your new folder. If you can't see it, tap **⬆ ../** to go up a level.
 2. Long-press it, choose **Set as HOME folder**, then **Set as HOME**.
-3. Tap the top of the screen and choose **Bookshelf > Open Bookshelf**.
-4. **Swipe down** on the shelf to refresh it. Now it shows just your books.
+3. Tap the top of the screen and choose **Bookshelf > Open Bookshelf**. Now it shows just your books.
 
 !shot fb-set-home-folder | Long-press your folder in the file browser
 

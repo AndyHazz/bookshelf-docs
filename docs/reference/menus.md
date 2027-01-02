@@ -263,7 +263,7 @@ Opened from **This shelf**, a shelf under **Other shelves**, **Default theme**, 
 !shot:side pack-wallpaper-browser | Wallpaper browser
 
 Wallpaper browser
-:   Tabs **All**, **Yours**, then one per pack with a wallpaper. Each picture is shown in the screen's shape, as the current scaling lays it. In portrait, one to a page, the picture on screen is used once you stop paging; in landscape, tap one (the one in use is outlined). The strip has **Same as wallpaper** (full screen browser only) and **No wallpaper**. The footer has **Scaling** (**Stretch**, **Crop to fill**, **Fit to screen**; default Stretch) and **Close**.
+:   Tabs **All**, **Yours**, then one per pack with a wallpaper. Each picture is shown in the screen's shape, as the current scaling lays it. Six to a page, four in landscape: tap one to use it (the one in use is outlined). The strip has **Same as wallpaper** (full screen browser only), **No wallpaper** and **Scaling** (**Stretch**, **Crop to fill**, **Fit to screen**; default Stretch).
 
 !shot:side pack-plank-browser | Plank browser
 
@@ -556,6 +556,9 @@ Each cover mark (from Progress bars down to Favorite icon or star rating) opens 
 **On-hold display: *choice***
 :   **None**, **Pause badge**, **Faded cover** or **Both**. A faded book is see-through. Default: Both.
 
+**Abandoned display: *choice***
+:   The same choices for abandoned books, with a badge of their own. Only on a KOReader that has the **Abandoned** status (nightly builds for now). Default: Both.
+
 **Show series #: *choice***
 :   The "#3" badge: **Always**, **Within series folder** or **Never**. **Show on books facing out** adds it to face-out books on spines shelves, in the corner (default: off). Default: Within series folder (Always if you upgraded from an older version).
 
@@ -718,7 +721,7 @@ The buttons that open the start menu while reading are under **Advanced > While 
 :   Closes the menu and starts [bulk selection](#bulk-selection).
 
 **Author name formatting: *choice***
-:   **Auto**, **First Last** or **Last, First**. Different spellings of the same author are merged either way. Default: First Last (Auto if you upgraded from an older version).
+:   **Unchanged** (as each book stores it), **First Last** or **Last, First**. Different spellings of the same author are merged either way. Default: First Last (Unchanged if you upgraded from an older version).
 
 **Spine text direction: *choice***
 :   **Top to bottom** or **Bottom to top**. Default: Top to bottom.
@@ -1056,7 +1059,7 @@ Start it from a book's **Select multiple**, a group's **Select *N***, or **Setti
 !shot:side bulk-edit-selected | Edit selected
 
 - At the top, what Apply will do, one change a line ("Pick what to change, then Apply." until you pick something), and **Select all in this shelf**.
-- **Reading status**: **Unopened**, **Reading**, **On hold** or **Finished**.
+- **Reading status**: **Unopened**, **Reading**, **On hold** or **Finished**, and **Abandoned** on a KOReader that has it.
 - **Rating**: one to five stars, or **Clear**.
 - **Collections**: **Favorite** **Add** or **Remove**, and a **Collections** row that opens a page of your collections: tap one to add the books to it, again to remove them from it, and again to leave it as it is.
 - **Also on Apply**: **Refresh metadata** and **Remove from history**.

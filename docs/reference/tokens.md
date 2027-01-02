@@ -66,7 +66,7 @@ Inside `[if:...]` you name a token without its `%`. It counts as true when the t
 | Write | Meaning |
 |---|---|
 | `[if:not series]` | When the token is empty |
-| `[if:batt<20]` | Compare numbers: `=`, `!=`, `<`, `>`, `<=`, `>=` |
+| `[if:batt<20]` | Compare numbers: `=`, `!=`, `<`, `>`, `<=`, `>=`. Never true when the token is empty |
 | `[if:status=finished]` | Compare text exactly |
 | `[if:lang!=en]` | Not equal |
 | `[if:series and rating]` | Both must be true |
